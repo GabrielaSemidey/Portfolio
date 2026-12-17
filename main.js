@@ -118,6 +118,22 @@ document.addEventListener("DOMContentLoaded", function () {
     return;
   }
 
+  // Cada contador se calcula con las tarjetas que hay en la pagina, asi no se
+  // desajusta al anadir o quitar proyectos (antes el numero estaba escrito a
+  // mano en el HTML y llego a no coincidir).
+  filterButtons.forEach((button) => {
+    const contador = button.querySelector(".filter-btn__count");
+    if (!contador) return;
+    const filtro = button.getAttribute("data-filter");
+    const total =
+      filtro === "all"
+        ? projectCards.length
+        : [...projectCards].filter(
+            (card) => card.getAttribute("data-category") === filtro
+          ).length;
+    contador.textContent = total;
+  });
+
   filterButtons.forEach((button) => {
     button.addEventListener("click", function () {
       const filterValue = this.getAttribute("data-filter");

@@ -379,6 +379,11 @@
   font-size: 0.75rem;
 }
 
+/* Si el JS no carga, el contador queda vacio: mejor no mostrar una pastilla en blanco */
+.filter-btn__count:empty {
+  display: none;
+}
+
 .filter-btn.active .filter-btn__count {
   background: rgba(255, 255, 255, 0.2);
 }
