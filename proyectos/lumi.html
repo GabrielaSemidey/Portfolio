@@ -275,7 +275,7 @@
                 <h2 data-i18n="project-detail.challenge">El Desafío</h2>
               </div>
               <div class="block-content block-content--quote">
-                <p data-i18n="project.lumi.challenge-text">Un concepto de hackathon no falla por falta de ideas, falla por exceso. La pregunta no era cómo hacer que Lumi se adaptara a cada persona —eso ya estaba respondido sobre el papel—, sino cuál era la versión más pequeña que todavía demostraba que la idea se sostiene, y cómo íbamos a saber si lo había demostrado.</p>
+                <p data-i18n="project.lumi.challenge-text">Un proyecto académico no falla por falta de ideas, falla por exceso. La pregunta no era cómo hacer que Lumi se adaptara a cada persona —eso ya estaba respondido sobre el papel—, sino cuál era la versión más pequeña que todavía demostraba que la idea se sostiene, y cómo íbamos a saber si lo había demostrado.</p>
               </div>
             </div>
 
@@ -310,7 +310,7 @@
                     <h2 data-i18n="project.lumi.mgmt-title">Decisiones de producto</h2>
                 </div>
                 <div class="block-content">
-                    <p data-i18n="project.lumi.mgmt-intro">Lumi empezó como concepto de concurso y acabó siendo código que funciona. Entre una cosa y otra hay una lista de decisiones que tomé yo, sin cliente que las aprobara y sin equipo a quien echarle la culpa. Estas son.</p>
+                    <p data-i18n="project.lumi.mgmt-intro">Lumi empezó como proyecto académico y acabó siendo código que funciona. Entre una cosa y otra hay una lista de decisiones que tomé yo, sin cliente que las aprobara y sin equipo a quien echarle la culpa. Estas son.</p>
 
                     <div class="timeline">
                         <div class="timeline__item">
@@ -1013,11 +1013,11 @@
     <section class="project-navigation">
       <div class="container">
         <div class="project-nav__grid">
-          <a href="tali.html" class="project-nav__item project-nav__item--prev">
+          <a href="cubico.html" class="project-nav__item project-nav__item--prev">
             <i class="fas fa-arrow-left" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-left"></use></svg></i>
             <div>
               <span class="project-nav__label" data-i18n="nav.previous">Anterior</span>
-              <span class="project-nav__title">TALI - <span data-i18n="project.tali.title">Agencia de Viajes</span></span>
+              <span class="project-nav__title">CUBICO - Energy Challenge</span>
             </div>
           </a>
 
@@ -1026,15 +1026,10 @@
             <span data-i18n="nav.view-all">Ver todos</span>
           </a>
 
-          <a
-            href="clinica-teleconsulta.html"
-            class="project-nav__item project-nav__item--next"
-          >
+          <a href="tali.html" class="project-nav__item project-nav__item--next">
             <div>
               <span class="project-nav__label" data-i18n="nav.next">Siguiente</span>
-              <span class="project-nav__title"
-                >Clínica Alemana - Teleconsulta</span
-              >
+              <span class="project-nav__title">TALI - <span data-i18n="project.tali.title">Agencia de Viajes Corporativa</span></span>
             </div>
             <i class="fas fa-arrow-right" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-right"></use></svg></i>
           </a>
@@ -1080,23 +1075,5 @@
 
     <script src="../translations.js"></script>
     <script src="../main.js"></script>
-    <script>
-      // Toggle function for LumiCoins rewards accordion
-      function toggleRewards() {
-        const accordion = document.getElementById('rewardsAccordion');
-        const content = accordion.querySelector('.rewards-accordion__content');
-        const icon = accordion.querySelector('.rewards-accordion__icon i');
-        
-        accordion.classList.toggle('active');
-        
-        if (accordion.classList.contains('active')) {
-          content.style.maxHeight = content.scrollHeight + 'px';
-          icon.style.transform = 'rotate(180deg)';
-        } else {
-          content.style.maxHeight = '0';
-          icon.style.transform = 'rotate(0deg)';
-        }
-      }
-    </script>
   </body>
 </html>

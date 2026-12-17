@@ -52,7 +52,8 @@ Como alguien en transición a roles de Producto, creo que **dirigir, verificar y
 - 🎓 **[UPC](https://gabrielasemidey.github.io/Portfolio/proyectos/upc.html)** - Rediseño de counters de admisión
 - ✈️ **[TALI](https://gabrielasemidey.github.io/Portfolio/proyectos/tali.html)** - Portal de gestión de viajes corporativos
 - 🏗️ **[MINCETUR](https://gabrielasemidey.github.io/Portfolio/proyectos/mincetur.html)** - Consultoría de innovación en sector público
-- 🏛️ **[Sector Público](https://gabrielasemidey.github.io/Portfolio/proyectos/sector-publico.html)** - Cuatro organismos del Estado
+- 🏛️ **[SUNEDU](https://gabrielasemidey.github.io/Portfolio/proyectos/sunedu.html)** - Implementación del manual de procesos
+- 🏛️ **[Sector Público](https://gabrielasemidey.github.io/Portfolio/proyectos/sector-publico.html)** - SERVIR, OSIPTEL y SAT: mis inicios en diseño de servicios
 - ⚡ **[Inkia Energy](https://gabrielasemidey.github.io/Portfolio/proyectos/inkia.html)** - Innovathon
 - 🚀 **[Motiv](https://gabrielasemidey.github.io/Portfolio/proyectos/motiv.html)** - Venture de educación
 - 🎤 **[TEDxUCAL](https://gabrielasemidey.github.io/Portfolio/proyectos/tedxucal.html)** - Medición de experiencia

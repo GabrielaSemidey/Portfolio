@@ -1,0 +1,13 @@
+# Saltos de línea normalizados: LF en el repositorio y en la copia de trabajo,
+# también en Windows. Evita diffs falsos de archivos enteros por CRLF.
+* text=auto eol=lf
+
+# Binarios: Git no debe tocarlos
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.ico  binary
+*.mp4  binary
+*.pdf  binary

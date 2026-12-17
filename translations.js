@@ -10,7 +10,6 @@ const translations = {
     "nav.inicio": "Inicio",
     "nav.sobre-mi": "Sobre mí",
     "nav.proyectos": "Proyectos",
-    "nav.frontend": "Frontend",
     "nav.journey": "Journey",
     "nav.contacto": "Contacto",
     "nav.previous": "Anterior",
@@ -38,7 +37,6 @@ const translations = {
     "project.link-code": "Código",
     "project.link-demo": "Demo",
     "project.link-live": "Ver sitio",
-    "project.back-home": "Volver al inicio",
     "project.back-projects": "Volver a proyectos",
 
     // ============================================
@@ -46,9 +44,7 @@ const translations = {
     // (Elementos que se repiten en TODAS las páginas detalle)
     // ============================================
     "project-detail.view-case": "Ver caso completo",
-    "project-detail.overview": "Resumen",
     "project-detail.challenge": "El desafío",
-    "project-detail.solution": "La solución",
     "project-detail.process": "Proceso",
     "project-detail.results": "Resultados",
     "project-detail.learnings": "Aprendizajes",
@@ -62,8 +58,6 @@ const translations = {
     "project-detail.location": "Ubicación",
     "project-detail.scope": "Alcance",
     "project-detail.impact": "Impacto",
-    "project-detail.tech-stack": "Stack Técnico",
-    "project-detail.tools": "Herramientas",
     "project-detail.specific-impacts": "Impactos específicos:",
     "project-detail.reflections": "Reflexiones",
     "project-detail.visual-resources": "Recursos Visuales",
@@ -98,7 +92,6 @@ const translations = {
     "metrics.interviews": "entrevistas",
     "metrics.systems": "sistemas",
     "metrics.users": "usuarios",
-    "metrics.projects": "proyectos",
     "metrics.teachers": "docentes",
     "metrics.students": "estudiantes",
 
@@ -158,9 +151,6 @@ const translations = {
     // Journey
     "journey.btn": "Conoce mi recorrido profesional",
     "journey.text-1": "Mi evolución desde Service Designer hasta Product Owner, certificaciones y proyectos clave.",
-    "experience.badge": "Experiencia",
-    "moment.badge": "Momento Clave",
-    "camino.badge": "Mi Camino",
 
     // Highlight Cards
     "highlight.1.title": "Visión de Producto",
@@ -195,9 +185,6 @@ const translations = {
     "skills.cat-3": "Research y validación",
     "skills.tools": "Herramientas",
     "skills.proof": "Visto en:",
-    "skills.legend-advanced": "Advanced",
-    "skills.legend-intermediate": "Intermediate",
-    "skills.legend-learning": "Learning",
 
     // ============================================
     // INDEX.HTML - CONTACT
@@ -682,11 +669,6 @@ const translations = {
 
     "project.agenda.visual-findings-desc":
       "Presentación de hallazgos en modo storytelling para comunicar insights al equipo y stakeholders.",
-    "project.agenda.visual-findings-caption": "Comunicación de insights mediante narrativa visual",
-    "project.agenda.visual-findings-1": "Carla, madre de los pacientes",
-    "project.agenda.visual-findings-2": "Lore, empleada del Contact Center",
-    "project.agenda.visual-findings-3": "Oscar, el pediatra",
-    "project.agenda.visual-findings-4": '"¡Pero, ya somos pacientes!"',
     "project.agenda.visual-blueprint-desc":
       "Entender las áreas, el servicio y cómo este debía integrarse a los sistemas existentes de la clínica.",
     "project.agenda.visual-blueprint-caption": "Service Blueprint completo del sistema de agendamiento",
@@ -839,7 +821,6 @@ const translations = {
     "project.teleconsulta.visual-storytelling-title": "Presentación de Hallazgos e Insights",
     "project.teleconsulta.visual-storytelling-desc":
       "Storytelling visual con la narrativa de Mariana y Fernando, estructurada como una película con actos que representan los pain points del servicio.",
-    "project.teleconsulta.visual-storytelling-caption": "Hallazgos comunicados mediante storytelling cinematográfico",
     "project.teleconsulta.visual-personas-title": "Construction of Personas",
     "project.teleconsulta.visual-personas-desc":
       "Perfiles de usuario creados a partir de la investigación, con sus pain points principales y contexto de uso.",
@@ -1164,16 +1145,11 @@ const translations = {
     // ============================================
     "badge.product": "Producto",
     "badge.validated": "Concepto validado",
-    "badge.four-agencies": "4 organismos",
 
     "project.motiv.desc": "Producto edtech desde cero: trece Jobs To Be Done, dos direcciones de producto contrastadas y un concepto validado en tres sprints.",
     "project.motiv.m1": "Jobs",
     "project.motiv.m2": "Sprints",
     "project.motiv.m3": "Conceptos",
-    "project.publico.desc": "Dos años diseñando servicios dentro de la administración pública: atención al ciudadano, datos educativos, telecomunicaciones y formación de directivos.",
-    "project.publico.m1": "Organismos",
-    "project.publico.m2": "Regiones",
-    "project.publico.m3": "Talleres",
     // --- motiv ---
     "project.motiv.hero-title":
       "Motiv — Venture Educación",
@@ -1255,117 +1231,6 @@ const translations = {
       "<strong>Lo que haría distinto:</strong> cerrar antes la pregunta del precio. La llevamos al segundo sprint y solo a dos de los cuatro perfiles; con un producto que dependía de vender a instituciones, esa conversación tendría que haber sido la primera, no la cuarta.",
 
     // --- sector-publico ---
-    "project.publico.hero-title":
-      "Sector Público — Cuatro organismos del Estado",
-    "project.publico.hero-subtitle":
-      "Dos años diseñando servicios dentro de la administración pública peruana: atención al ciudadano, datos educativos, regulación de telecomunicaciones y formación de directivos. Talleres en Lima y en cinco regiones.",
-    "project.publico.cta-text":
-      "Si trabajas con administración pública o consultoría y quieres saber cómo se mide la adopción de un proceso, hablemos.",
-    "project.publico.title":
-      "Sector Público — Cuatro organismos del Estado",
-    "project.publico.contexto-p1":
-      "Entre 2017 y 2018 trabajé desde una consultora de diseño estratégico en una serie de encargos para organismos del Estado peruano. Cuatro instituciones muy distintas, con un patrón común: todas tenían el proceso escrito y ninguna conseguía que su gente lo usara.",
-    "project.publico.contexto-p2":
-      "Es el tipo de encargo que más se parece al trabajo que hoy pide una consultora o una administración pública: muchos actores, reglas que no se pueden saltar, y resultados que hay que demostrar ante alguien que no estuvo en la sala.",
-    "project.publico.desafio-p1":
-      "Diseñar dentro de la administración pública tiene una restricción que no existe en producto digital: no se puede cambiar el proceso porque a alguien se le ocurra una idea mejor. El proceso está normado, y lo que se puede mover es cómo lo entiende y lo ejecuta la gente que lo opera.",
-    "project.publico.desafio-p2":
-      "Eso cambia la pregunta de diseño. No es «qué construimos», sino «cómo conseguimos que un manual que ya existe deje de estar en un cajón». Y obliga a algo que en producto se da por hecho y en el sector público casi nunca se hace: medir si la adopción ocurrió de verdad.",
-    "project.publico.rol-p1":
-      "Entré como Service Designer en un equipo de consultoría pequeño, en un momento temprano de mi carrera. Mi trabajo fue el de campo y el de estructura: preparar y facilitar talleres, sistematizar lo que salía de ellos, y convertirlo en los documentos que el organismo tenía que poder usar después sin nosotros.",
-    "project.publico.rol-item1":
-      "Preparación y facilitación de talleres de co-creación con funcionarios públicos.",
-    "project.publico.rol-item2":
-      "Trabajo de campo en Lima y en cinco regiones del país.",
-    "project.publico.rol-item3":
-      "Sistematización de resultados en informes entregables al organismo.",
-    "project.publico.rol-item4":
-      "Diseño de los instrumentos de medición: encuestas de línea base e indicadores.",
-    "project.publico.encargos-title":
-      "Los cuatro encargos",
-    "project.publico.encargos-p1":
-      "Cada organismo llegó con un problema distinto, y cada uno pedía una herramienta distinta.",
-    "project.publico.encargos-t1-title":
-      "1. Superintendencia de educación superior — implantar un manual de procesos",
-    "project.publico.encargos-t1-text":
-      "El encargo más completo de la etapa. La unidad de atención al ciudadano tenía un manual de gestión de procesos aprobado y sin uso real. El trabajo fue un ciclo entero de diseño colaborativo —entendimiento, definición del problema, ideación, conceptualización, prototipado y validación— con el propio personal de ventanilla y de call center como participantes, no como sujetos de estudio. Arrancó con un Scope Canvas donde jefatura, planeamiento y supervisores pusieron por escrito qué esperaba cada uno del proyecto, y cerró con un informe de sistematización y una propuesta de indicadores.",
-    "project.publico.encargos-t2-title":
-      "2. Regulador de telecomunicaciones — blueprint y arquitectura de información",
-    "project.publico.encargos-t2-text":
-      "Aquí el trabajo fue más acotado y más técnico: un service blueprint del servicio, un taller de identificación de variables y construcción de definiciones compartidas —porque el mismo término significaba cosas distintas en dos áreas de la misma casa— y card sorting con usuarios reales para ordenar la información según su lógica y no según el organigrama. El taller de definiciones es de esos que parecen burocracia y ahorran meses: sin vocabulario común no hay blueprint que aguante.",
-    "project.publico.encargos-t3-title":
-      "3. Ministerio de Educación — investigación de campo en regiones",
-    "project.publico.encargos-t3-text":
-      "Para el portal de estadística educativa hubo levantamiento de requerimientos junto a un centro de investigación, dos talleres de levantamiento de verbos —qué hace realmente el usuario con el dato, expresado en acciones y no en funcionalidades— y focus groups. Y trabajo de campo de verdad: Arequipa, Moyobamba, Huancavelica, Yurimaguas y Tacna. Diseñar una herramienta de datos para el país entero desde una oficina de la capital es la forma más rápida de construir algo que solo sirve en la capital.",
-    "project.publico.encargos-t4-title":
-      "4. Autoridad del servicio civil — formación de directivos públicos",
-    "project.publico.encargos-t4-text":
-      "Sesiones de trabajo con directivos públicos en formación, dentro de sus programas de desarrollo. El encargo más corto de los cuatro y el que más cambia la perspectiva: enseñar métodos de diseño a quienes toman decisiones dentro del Estado multiplica el alcance mucho más que aplicarlos tú en un proyecto concreto.",
-    "project.publico.c1-title": "Superintendencia de educación superior — Manual de procesos",
-    "project.publico.c1-desc": "Un manual de procesos aprobado que nadie usaba. Ciclo completo de co-creación con el personal de atención al ciudadano, línea base medida antes de intervenir y una recomendación de fondo: pasar de diecisiete procedimientos a tres actividades.",
-    "project.publico.c1-m1": "Procedimientos",
-    "project.publico.c1-m2": "Fases",
-    "project.publico.c1-m3": "Preguntas base",
-    "project.publico.c2-title": "Regulador de telecomunicaciones — Blueprint y vocabulario común",
-    "project.publico.c2-desc": "El mismo término significaba cosas distintas en dos áreas de la misma institución. Taller de definiciones compartidas, service blueprint del servicio y card sorting con usuarios para ordenar la información según su lógica y no según el organigrama.",
-    "project.publico.c2-m1": "Entregable",
-    "project.publico.c2-m2": "Con usuarios",
-    "project.publico.c2-m3": "Definiciones",
-    "project.publico.c3-title": "Ministerio de Educación — Investigación de campo en regiones",
-    "project.publico.c3-desc": "Requerimientos para el portal nacional de estadística educativa construidos fuera de la capital: focus groups, talleres para traducir funcionalidades en lo que el usuario hace de verdad con el dato y trabajo de campo en cinco regiones.",
-    "project.publico.c3-m1": "Regiones",
-    "project.publico.c3-m2": "Talleres",
-    "project.publico.c3-m3": "Portal nacional",
-    "project.publico.c4-title": "Autoridad del servicio civil — Formación de directivos públicos",
-    "project.publico.c4-desc": "Sesiones de trabajo con directivos públicos en formación, dentro de sus programas de desarrollo: métodos de diseño de servicios en manos de quienes toman las decisiones dentro del Estado.",
-    "project.publico.c4-m1": "Formato",
-    "project.publico.c4-v1": "Talleres",
-    "project.publico.c4-m2": "Audiencia",
-    "project.publico.c4-v2": "Directivos",
-    "project.publico.c4-m3": "Método",
-    "project.publico.c4-v3": "Diseño",
-    "project.publico.medicion-title":
-      "Cómo se mide que un proceso se adoptó",
-    "project.publico.medicion-p1":
-      "El bloque anterior cuenta qué se hizo. Este cuenta la parte que casi nunca se documenta y que es la que de verdad distingue un proyecto de sector público bien llevado de un taller bonito.",
-    "project.publico.medicion-t1-title":
-      "1. Definir qué significa «implementado» antes de medir",
-    "project.publico.medicion-t1-text":
-      "Antes de preguntar nada se acordó por escrito cómo se reconocería un proceso implementado, y se fijó en tres atributos: que el desempeño sea el esperado, que las reglas se cumplan de forma natural y no por vigilancia, y que la experiencia resultante sea buena. Parece obvio y casi nunca se hace. Sin esa definición previa, cualquier resultado de la encuesta se puede leer como un éxito.",
-    "project.publico.medicion-t2-title":
-      "2. Una línea base antes de intervenir",
-    "project.publico.medicion-t2-text":
-      "Se pasó una encuesta corta al personal antes de empezar —ocho preguntas con escala de cinco puntos— para tener con qué comparar al final. Una de ellas preguntaba directamente si conocían y usaban el manual, con opciones que incluían «¿qué es eso?». Preguntarlo así, admitiendo la respuesta incómoda, es lo que hace que el dato sirva.",
-    "project.publico.medicion-t3-title":
-      "3. Auditar el indicador que ya existía",
-    "project.publico.medicion-t3-text":
-      "El organismo ya medía satisfacción y venía sacando notas altas. El informe final documentó por qué ese número no era fiable: se toma en un instante que no representa toda la experiencia, se pide al ciudadano delante del funcionario que le acaba de atender, la escala no tiene rúbrica que distinga un 2 de un 3, y no recoge ninguna opinión abierta. Decirle a un cliente que su métrica favorita está sesgada no es cómodo, y es exactamente el trabajo.",
-    "project.publico.medicion-t4-title":
-      "4. Recomendar menos, no más",
-    "project.publico.medicion-t4-text":
-      "La recomendación principal fue reducir el manual de diecisiete procedimientos a tres actividades generales, con instructivos específicos colgando de cada una. El argumento no era estético: con esa estructura, añadir o quitar un servicio deja de obligar a reescribir el manual entero. La mayor parte del valor que entregamos fue quitar, no añadir.",
-    "project.publico.medicion-t5-title":
-      "5. Decir dónde no llega la solución",
-    "project.publico.medicion-t5-text":
-      "En ideación y prototipado apareció con fuerza la tentación de digitalizarlo todo. La validación mostró que digitalizar no resolvía nada mientras los plazos del servicio siguieran dependiendo de áreas ajenas a la unidad. Eso quedó escrito en las conclusiones: buena parte de los problemas visibles en la ventanilla se originan mucho antes y fuera de su competencia. Dejar constancia de lo que el proyecto no puede arreglar es lo que evita que se le mida por ello.",
-    "project.publico.resultados-p1":
-      "Los resultados de esta etapa son de los que no se ven en una captura de pantalla:",
-    "project.publico.resultados-item1":
-      "El manual de procesos pasó de documento archivado a referencia usada, medido con encuesta antes y después.",
-    "project.publico.resultados-item2":
-      "El organismo se quedó con la ruta metodológica instalada: el área de planeamiento participó en todo el proceso para poder repetirlo sin la consultora.",
-    "project.publico.resultados-item3":
-      "Propuesta de indicadores para medir la maduración del proceso, entregada como anexo del informe final.",
-    "project.publico.resultados-item4":
-      "Vocabulario compartido entre áreas que antes usaban los mismos términos con significados distintos.",
-    "project.publico.resultados-item5":
-      "Investigación de campo en cinco regiones, no solo en la capital.",
-    "project.publico.aprendizajes-p1":
-      "<strong>La resistencia no es al cambio, es a la falta de sentido.</strong> El personal de ventanilla no se oponía al manual: no entendía qué problema suyo resolvía. En cuanto construyeron ellos mismos los prototipos de sus propios procedimientos, la discusión cambió de tono.",
-    "project.publico.aprendizajes-p2":
-      "<strong>Co-crear no es un gesto simpático, es la estrategia de adopción.</strong> En un organismo público no puedes imponer un proceso nuevo: solo puedes conseguir que la gente lo reconozca como suyo. Que participara el área de planeamiento no fue cortesía, fue la única forma de que quedara capacidad instalada.",
-    "project.publico.aprendizajes-p3":
-      "<strong>Lo que haría distinto:</strong> empujar para medir más tarde, no solo al terminar. La encuesta final se pasó con el proyecto todavía caliente, y eso infla cualquier resultado. Una medición a los tres o seis meses habría dicho mucho más sobre si la adopción aguantó.",
 
 
     // ============================================
@@ -1373,7 +1238,7 @@ const translations = {
     // ============================================
     "project.lumi.mgmt-title": "Decisiones de producto",
     "project.lumi.mgmt-intro":
-      "Lumi empezó como concepto de concurso y acabó siendo código que funciona. Entre una cosa y otra hay una lista de decisiones que tomé yo, sin cliente que las aprobara y sin equipo a quien echarle la culpa. Estas son.",
+      "Lumi empezó como proyecto académico y acabó siendo código que funciona. Entre una cosa y otra hay una lista de decisiones que tomé yo, sin cliente que las aprobara y sin equipo a quien echarle la culpa. Estas son.",
     "project.lumi.mgmt-1-title": "1. Lo primero fue quitar, no añadir",
     "project.lumi.mgmt-1-text":
       "El concepto original tenía blockchain con tokens canjeables, perfilado de personalidad cruzado con situación vital, IA predictiva y analítica de comportamiento. Todo eso quedó fuera de la primera versión, y lo escribí así de explícito en la especificación: «esta versión NO usará blockchain». No porque fuera mala idea, sino porque ninguna de esas piezas se podía construir ni validar en el tiempo que tenía, y un MVP que depende de tecnología que no dominas no es un MVP, es una promesa. Lo que quedó: tres páginas, cinco perfiles de aprendizaje y un sistema de recompensas sin cadena de bloques detrás.",
@@ -2150,7 +2015,7 @@ const translations = {
     // PROYECTO LUMI
     // ============================================
 
-    "project.lumi.hero-title": "Lumi — De concepto de hackathon a producto con alcance",
+    "project.lumi.hero-title": "Lumi — De proyecto académico a producto con alcance",
     "project.lumi.hero-subtitle":
       "Un concepto educativo con blockchain, IA predictiva y un backend entero sobre el papel. La decisión de producto no fue qué construir, fue qué no construir todavía, y escribirlo antes de empezar.",
 
@@ -2164,7 +2029,7 @@ const translations = {
 
     // Challenge
     "project.lumi.challenge-text":
-      "Un concepto de hackathon no falla por falta de ideas, falla por exceso. La pregunta no era cómo hacer que Lumi se adaptara a cada persona —eso ya estaba respondido sobre el papel—, sino cuál era la versión más pequeña que todavía demostraba que la idea se sostiene, y cómo íbamos a saber si lo había demostrado.",
+      "Un proyecto académico no falla por falta de ideas, falla por exceso. La pregunta no era cómo hacer que Lumi se adaptara a cada persona —eso ya estaba respondido sobre el papel—, sino cuál era la versión más pequeña que todavía demostraba que la idea se sostiene, y cómo íbamos a saber si lo había demostrado.",
 
     // Role
     "project.lumi.role-text":
@@ -2217,19 +2082,6 @@ const translations = {
     "project.lumi.process-4-tech": "<strong>Tecnologías:</strong> HTML, CSS, JavaScript, React (planned)",
 
     // Propuesta de Valor
-    "project.lumi.value-title": "Lumi transforma el aprendizaje en una experiencia emocionante, personal y accesible.",
-    "project.lumi.value-1-title": "Rutas Adaptadas a Ti",
-    "project.lumi.value-1-text":
-      "No más contenido genérico. Lumi identifica cómo aprendes mejor y crea rutas personalizadas según tu estilo cognitivo, intereses y ritmo. Tu camino es único.",
-    "project.lumi.value-2-title": "Recompensas Reales",
-    "project.lumi.value-2-text":
-      "Los LumiCoins no son medallas virtuales: se canjean por mentorías con expertos, recursos premium, certificados verificados y becas. Tu esfuerzo tiene valor tangible.",
-    "project.lumi.value-3-title": "Para Todos los Estilos",
-    "project.lumi.value-3-text":
-      "Desde estudiantes de 12 años hasta jóvenes adultos de 25+. Materias escolares, habilidades para la vida (adulting) y refuerzo académico en una sola plataforma.",
-    "project.lumi.value-4-title": "IA al Servicio del Aprendiz",
-    "project.lumi.value-4-text":
-      "Desde personalización hasta analítica predictiva para anticipar abandonos, cada innovación potencia la experiencia humana sin perder la calidez del acompañamiento.",
 
     // Los 5 Estilos
     "project.lumi.styles-title": "Los cinco perfiles de aprendizaje",
@@ -2263,24 +2115,9 @@ const translations = {
     "project.lumi.coins-step-2-text": "El balance se acumula y persiste entre sesiones. Construido, con persistencia local en vez de backend, por la decisión de alcance.",
     "project.lumi.coins-step-3-title": "Canjea",
     "project.lumi.coins-step-3-text": "El canje por mentorías, recursos o certificados. Diseñado y simulado, no construido: depende de acuerdos que todavía no existen.",
-    "project.lumi.coins-item-1": "Mentorías con expertos en tu área de interés",
-    "project.lumi.coins-item-2": "Recursos educativos premium (libros, cursos, herramientas)",
-    "project.lumi.coins-item-3": "Certificados verificados que validan tu aprendizaje",
-    "project.lumi.coins-item-4": "Descuentos en programas especializados",
-    "project.lumi.coins-item-5": "Becas parciales para formación externa",
     "project.lumi.coins-highlight": "De los tres pasos, los dos primeros son producto y el tercero es todavía una hipótesis. Decirlo así es más útil que enseñar el bucle entero como si estuviera resuelto.",
 
     // Diferenciadores
-    "project.lumi.diff-1":
-      "5 Estilos de Aprendizaje: Sistema único de personalización que adapta contenido según cómo procesas información (visual, auditivo, kinestésico, lógico, colaborativo)",
-    "project.lumi.diff-2":
-      "LumiCoins con valor real: Sistema de recompensas que se canjea por mentorías, recursos premium, certificados y becas",
-    "project.lumi.diff-3": "Rutas dinámicas: Experiencias que se adaptan continuamente según avance, perfil y feedback del usuario",
-    "project.lumi.diff-4":
-      "Adulting + Academia: Combina materias tradicionales con habilidades para la vida real (impuestos, finanzas personales, vida profesional)",
-    "project.lumi.diff-5": "Tecnología + Humanidad: Combina IA avanzada con acompañamiento humano cercano y empático",
-    "project.lumi.diff-6":
-      "Accesibilidad total: Diseñada para múltiples dispositivos y perfiles, desde nativos digitales hasta personas con baja afinidad tecnológica",
 
     // Results
     "project.lumi.result-1-value": "Estilos de aprendizaje personalizados",
@@ -2330,11 +2167,427 @@ const translations = {
     "sidebar.interested-text-lumi": "Si quieres conocer más sobre mi trabajo con IA y diseño estratégico, hablemos.",
 
     // ============================================
+    // PROYECTO: MIBUS
+    // ============================================
+    "project.mibus.badge-mvp": "MVP en uso",
+    "project.mibus.badge-type": "Producto + IA",
+    "project.mibus.hero-title": "MiBus, gestión operativa para buses turísticos",
+    "project.mibus.hero-subtitle": "Proyecto propio de producto. Empecé investigando la operación desde dentro, diseñé una plataforma de gestión y terminé lanzando un MVP móvil que hoy usan a diario unas diez personas. Lo hice en tres meses, con 17 versiones, yo sola y apoyada en tres agentes de IA.",
+    "project.mibus.pais": "España",
+    "project.mibus.equipo-corto": "1 persona + 3 agentes de IA",
+    "project.mibus.contexto-title": "Contexto",
+    "project.mibus.contexto-p1": "En una empresa de buses turísticos, cada salida depende de que mucha gente sepa dónde tiene que estar y a qué hora. Cada mañana alguien prepara a mano la frecuencia del día, es decir, qué bus sale a qué hora y con qué conductor, guía y monitor. Suele hacerlo muy temprano y muchas veces fuera de su turno, cuadrando turnos, rotaciones, descansos y las horas máximas de los conductores. Luego la manda como imagen a un grupo de WhatsApp y cada uno se busca ahí.",
+    "project.mibus.contexto-p2": "Se trabajaba con hojas de cálculo, WhatsApp personal y una app de fichaje aparte. Ninguna estaba pensada para usarse en la calle. Los errores aparecían al pasar la información de una a otra: del cuadrante a la frecuencia, de la frecuencia al grupo, y del grupo a lo que recordaba quien estaba de turno.",
+    "project.mibus.contexto-p3": "<strong>MiBus es un proyecto independiente.</strong> Surgió de mi experiencia trabajando en la operación. La empresa no lo encargó ni participó en él.",
+    "project.mibus.visual-hero": "La pantalla principal de MiBus en modo claro y oscuro.",
+    "project.mibus.desafio-title": "El desafío",
+    "project.mibus.desafio-text": "¿Cómo quitarles a los dispatchers y al personal de calle tareas manuales que dependen de la memoria y fallan cada vez que algo cambia? ¿Y cómo empezar por algo que pudiera construir yo sola, sin acceso a los sistemas de la empresa y sin poner datos en manos de terceros?",
+    "project.mibus.visual-plantas": "Cada rol ve solo su planta del bus. La otra es un punto ciego.",
+    "project.mibus.rol-title": "Mi rol en el proyecto",
+    "project.mibus.rol-p1": "La idea, la dirección y la ejecución fueron mías. Como <strong>Product Owner y Product Designer</strong> hice el discovery, saqué y validé las reglas de la operación, diseñé la plataforma y decidí qué entraba primero. Después construí el MVP dirigiendo a tres agentes de IA. A cada uno le di un rol concreto y unos límites claros.",
+    "project.mibus.rol-equipo-title": "<strong>El equipo:</strong>",
+    "project.mibus.rol-equipo-1": "Yo, como Product Owner y Product Designer.",
+    "project.mibus.rol-equipo-2": "Dani, agente de UX/UI. Llevó mi diseño base hasta un UI kit completo.",
+    "project.mibus.rol-equipo-3": "Cris, agente de contenido turístico. Investigó cada lugar y escribió y revisó los guiones de las paradas.",
+    "project.mibus.rol-equipo-4": "Revi, agente de programación. Escribió el código, lo probó e hizo una auditoría de seguridad en cada versión.",
+    "project.mibus.rol-resp-title": "<strong>De qué me encargué:</strong>",
+    "project.mibus.rol-resp-1": "Investigar la operación con entrevistas individuales y en grupo, observación y análisis de cómo se trabaja.",
+    "project.mibus.rol-resp-2": "Sacar las reglas con las que se asigna al personal y comprobarlas con días reales.",
+    "project.mibus.rol-resp-3": "Diseñar la plataforma: journeys, service blueprint, perfiles, matriz de permisos y backlog.",
+    "project.mibus.rol-resp-4": "Recortar el alcance del MVP de la plataforma y elegir qué dolores atacar primero.",
+    "project.mibus.rol-resp-5": "Hacer el diseño base de la app y los requerimientos del UI kit.",
+    "project.mibus.rol-resp-6": "Preparar a los agentes con contexto, reglas del producto, límites y criterios de aceptación.",
+    "project.mibus.rol-resp-7": "Revisar y aprobar cada entrega, probar con usuarios y decidir cuándo se publicaba.",
+    "project.mibus.proceso-title": "Enfoque y proceso",
+    "project.mibus.proceso-intro": "Al principio no pensaba en una app. Quería automatizar la frecuencia. Cada fase fue acotando el problema hasta dar con una primera pieza que pudiera construir y dejar en manos del equipo.",
+    "project.mibus.proceso-1-title": "1. Discovery desde dentro",
+    "project.mibus.proceso-1-text": "Investigación cualitativa en el día a día real:",
+    "project.mibus.proceso-1-item-1": "6 entrevistas individuales y 4 sesiones en grupo con conductores, guías, monitores, comerciales y dispatchers.",
+    "project.mibus.proceso-1-item-2": "Observación durante turnos completos.",
+    "project.mibus.proceso-1-item-3": "Análisis de cómo se organizan los turnos, las salidas y los avisos del día.",
+    "project.mibus.proceso-1-item-4": "Un service blueprint con un carril por perfil y cuatro journeys: pasajero, monitor y guía, conductor y dispatcher.",
+    "project.mibus.proceso-2-title": "2. Las reglas detrás de la frecuencia",
+    "project.mibus.proceso-2-text": "La frecuencia parecía hecha a ojo, pero seguía reglas. Las salidas se repiten, los buses y el personal rotan siguiendo patrones bastante estables, y el horario de cada conductor sale de su primera y su última vuelta. <strong>Cuando apliqué esas reglas al cuadrante de un día concreto, obtuve la misma frecuencia que se había usado ese día.</strong> Lo que las reglas no cubren son las averías, las ausencias o una calle cortada, y ahí es donde el dispatcher tiene que decidir.",
+    "project.mibus.proceso-3-title": "3. Primer prototipo en Excel",
+    "project.mibus.proceso-3-text": "Antes de pensar en una app, probé las reglas en una hoja de cálculo. Solo había que indicar qué bus hacía cada salida y con cuántos pasajeros, y lo demás se calculaba solo. Se la di a un dispatcher para que la probara. Sirvió para confirmar que la lógica funcionaba. También dejó claro que una hoja de cálculo no le llega a quien está en la calle con el móvil.",
+    "project.mibus.proceso-4-title": "4. Diseño de la plataforma",
+    "project.mibus.proceso-4-text": "Documenté el producto completo. Definí trece perfiles a partir de la estructura real de la operación, una matriz de permisos que separa a quien ejecuta de quien aprueba y un backlog de 53 historias en siete épicas. Para el MVP de la plataforma me quedé con 17 historias y un objetivo concreto: <em>que la frecuencia del día se genere sola, se actualice durante el turno y todo el equipo la vea</em>.",
+    "project.mibus.proceso-5-title": "5. MiBus, empezar por los dolores de cada puesto",
+    "project.mibus.proceso-5-text": "La plataforma necesita un servidor, cuentas de usuario, datos personales del equipo y una empresa que quiera adoptarla. Mientras eso no existiera, cada puesto seguía teniendo problemas diarios que se podían aliviar desde el móvil, sin conexión y sin compartir datos. MiBus nació para eso y para comprobar con el equipo si el proyecto tenía recorrido.",
+    "project.mibus.proceso-5-text-2": "Al principio lo pensé como una app. Pero no podía publicarla en la App Store y la mayoría del equipo usa iPhone. Por eso salió en dos versiones: una app para Android y una web app que se abre desde Chrome y se guarda como acceso directo en la pantalla del móvil.",
+    "project.mibus.proceso-6-title": "6. Desarrollo y lanzamiento con agentes de IA",
+    "project.mibus.proceso-6-item-1": "3 pruebas con usuarios antes del primer lanzamiento.",
+    "project.mibus.proceso-6-item-2": "Una prueba antes de cada versión, en turnos reales.",
+    "project.mibus.proceso-6-item-3": "Revisión de código y prueba de migración de datos en cada entrega.",
+    "project.mibus.proceso-6-item-4": "17 versiones en 3 meses, organizadas según lo que el equipo iba pidiendo.",
+    "project.mibus.servicio-title": "El servicio por dentro",
+    "project.mibus.servicio-intro": "El blueprint recorre una jornada en siete fases, con un carril para cada perfil. Casi todos los fallos aparecen cuando la información pasa de una herramienta a otra. Los journeys muestran el día de cada perfil, y el del pasajero enseña cómo todo esto acaba afectando a quien compra el ticket.",
+    "project.mibus.visual-blueprint": "Service blueprint con siete fases, un carril por perfil y ocho puntos de fallo.",
+    "project.mibus.visual-journey-pasajero": "Journey del pasajero. Sube con ilusión y la experiencia va a menos.",
+    "project.mibus.visual-journey": "Journey de monitor y guía. Van en el mismo bus y viven días distintos.",
+    "project.mibus.visual-journey-conductor": "Journey del conductor. Parte de su trabajo no aparece en ningún horario.",
+    "project.mibus.visual-journey-dispatcher": "Journey del dispatcher, el perfil que más carga lleva.",
+    "project.mibus.oportunidades-title": "Mapa de oportunidades",
+    "project.mibus.oportunidades-p1": "De la investigación salió una lista de todo lo que se podía mejorar en cada puesto. Para decidir por dónde empezar busqué los dolores más fuertes de cada rol y me fijé en cuáles podía aliviar ya con una herramienta en el móvil.",
+    "project.mibus.oportunidades-item-1": "<strong>Monitores y guías: cuántos asientos quedan.</strong> Antes de llegar a una parada necesitan saber si pueden subir gente y a cuántas personas. Era uno de los problemas que más se repetían en las entrevistas. De ahí salió el contador de ocupación por planta.",
+    "project.mibus.oportunidades-item-2": "<strong>Comerciales: las comisiones.</strong> No tenían ninguna herramienta para llevarlas. Algunos se hacían su propio Excel y otros echaban las cuentas a mano a fin de mes para comprobar que estaban bien. De ahí salió el registro de ventas del día.",
+    "project.mibus.oportunidades-item-3": "<strong>Todo el equipo: el horario.</strong> El cuadrante es un Excel bastante complejo que solo dice qué turno te toca cada día. Para saber a qué hora entras y sales tienes que ir a buscar ese turno a otra parte. MiBus te enseña directamente tus días libres y tu horario de cada día.",
+    "project.mibus.oportunidades-item-4": "<strong>Monitores y guías: el servicio colapsado.</strong> Los fines de semana por la mañana el servicio se satura. Hacían falta ideas para invitar a la gente a bajarse en algunas paradas y un sitio donde apuntar qué contar cuando hay mucho tráfico. Así nació el guion de paradas, la última pieza que añadimos.",
+    "project.mibus.oportunidades-p2": "Lo que quedó para la plataforma, como la frecuencia automática o la mensajería oficial, necesita datos compartidos y que la empresa participe.",
+    "project.mibus.visual-oportunidades": "Lo que ya está construido, el MVP de la plataforma y lo que vendría después.",
+    "project.mibus.decisiones-title": "Decisiones de producto",
+    "project.mibus.decisiones-1-title": "1. Empezar por los dolores del día a día",
+    "project.mibus.decisiones-1-text": "La frecuencia automática era lo que más impacto tendría en la operación, pero dependía de la empresa. Mientras tanto, cada puesto tenía problemas de todos los días que podía aliviar sin esperar a nadie: las plazas libres para monitores y guías, las comisiones para los comerciales y el horario para todos. Además, tenía que hacerlo sin exponer datos y dejando preparada la base de la plataforma.",
+    "project.mibus.decisiones-2-title": "2. Sin conexión y sin cuentas",
+    "project.mibus.decisiones-2-text": "En la calle la conexión falla mucho, y el equipo no quería registrarse ni dar sus datos. Por eso, en las dos versiones, todo se guarda en el propio móvil y nada se sube a internet. Así se reduce mucho el riesgo de seguridad.",
+    "project.mibus.decisiones-2-text-2": "La app de Android tiene dos ventajas que la web no puede ofrecer. Se pueden usar los botones de volumen para sumar y restar asientos sin mirar la pantalla. Y, si le das permiso, te avisa de tu hora de entrada, de salida y de comida. En cada versión se comprueba que la app no pide permiso de internet, que no usa librerías externas y que ninguna actualización borra datos.",
+    "project.mibus.decisiones-3-title": "3. El número importante, bien grande",
+    "project.mibus.decisiones-3-text": "En la parada todos preguntan cuántos caben. Por eso las plazas libres son el número más grande de la pantalla. Los avisos tienen tres estados, cada uno con un único significado, y cuando el bus se llena el botón de sumar se desactiva.",
+    "project.mibus.visual-contador": "Se cuenta por planta y cada toque actualiza las plazas libres.",
+    "project.mibus.visual-bus-lleno": "Aviso de casi lleno. Cuando se llena, el botón de sumar se desactiva.",
+    "project.mibus.visual-salimos": "Con un toque en «Salimos» se copia el mensaje de salida.",
+    "project.mibus.decisiones-4-title": "4. La app propone y la persona decide",
+    "project.mibus.decisiones-4-text": "Este principio vale para la app y para la plataforma. En MiBus, la ruta se deduce del turno y de la hora, y el mensaje de salida se escribe solo. En la plataforma, el sistema propone la frecuencia y el dispatcher decide qué hacer con las excepciones.",
+    "project.mibus.decisiones-5-title": "5. Quien ejecuta no es quien aprueba",
+    "project.mibus.decisiones-5-text": "En la primera versión de los permisos, todas las aprobaciones pasaban por una sola persona, y eso frenaba la operación. En la versión final las aprobaciones se reparten por niveles y siguen tres reglas. Nadie necesita la aprobación de alguien con un cargo inferior. Quien aprueba tiene que estar de turno. Y si una solicitud no recibe respuesta, sube sola al siguiente nivel.",
+    "project.mibus.ia-title": "Cómo trabajé con agentes de IA",
+    "project.mibus.ia-p1": "Los agentes hacían el trabajo, y las decisiones de producto las tomaba yo. Para que todo fuera coherente entre ellos y de una sesión a otra, me apoyé en tres prácticas:",
+    "project.mibus.ia-item-1": "<strong>Reglas por escrito.</strong> Tenía un documento con los principios del producto y el contenido de cada versión. Cada agente lo revisaba antes de ponerse a trabajar y me avisaba si algo que le pedía iba en contra de una regla.",
+    "project.mibus.ia-item-2": "<strong>Roles separados.</strong> Cada agente tenía su función y sus límites.",
+    "project.mibus.ia-item-3": "<strong>Revisión en cada paso.</strong> No se programaba nada que yo no hubiera aprobado, y no se publicaba nada que no hubiera probado en un turno real.",
+    "project.mibus.visual-equipo": "Una Product Owner y tres agentes de IA, siguiendo el mismo ciclo en cada versión.",
+    "project.mibus.diseno-title": "Del diseño base al UI kit",
+    "project.mibus.diseno-p1": "El diseño base de la app es mío: cómo se organizan las pantallas, qué información va primero y la línea visual. Lo pensé para que se entendiera en dos segundos, a pleno sol y con el bus en marcha. Con mis requerimientos se creó el UI kit de la versión 2.0, que tiene tres temas, colores fijos para cada estado, una jerarquía de botones clara y zonas táctiles de 48 px como mínimo.",
+    "project.mibus.visual-antes-despues": "A la izquierda, la versión 1.x. A la derecha, la 2.x con el nuevo UI kit.",
+    "project.mibus.visual-frecuencia": "La frecuencia del día con las tres próximas salidas.",
+    "project.mibus.visual-confirmar": "Antes de guardar, la app muestra cómo queda el cambio.",
+    "project.mibus.visual-libres": "Las plazas libres, el número más grande de la pantalla.",
+    "project.mibus.visual-temas": "Los tres temas, en modo claro arriba y oscuro abajo.",
+    "project.mibus.resultados-title": "Resultados",
+    "project.mibus.metrica-1": "Personas la usan a diario, sin ser una herramienta oficial",
+    "project.mibus.metrica-2": "Versiones en 3 meses",
+    "project.mibus.metrica-3": "Sesiones de investigación",
+    "project.mibus.metrica-4": "Historias en el MVP de la plataforma",
+    "project.mibus.impactos-title": "Qué ha cambiado:",
+    "project.mibus.impacto-1": "La ocupación de las dos plantas se ve en todo momento, sin tener que recorrer el bus.",
+    "project.mibus.impacto-2": "Las tres próximas salidas están siempre a la vista, con cuenta atrás.",
+    "project.mibus.impacto-3": "El mensaje de salida se genera con un toque y con el formato que usa el equipo.",
+    "project.mibus.impacto-4": "La gente la ha ido adoptando sola. Ya la usan en tres puestos distintos porque se la recomiendan entre compañeros.",
+    "project.mibus.impacto-5": "Las reglas de asignación están documentadas y comprobadas con días reales, listas para automatizar.",
+    "project.mibus.impacto-6": "La plataforma está diseñada entera, con su MVP definido y su hoja de ruta.",
+    "project.mibus.resultados-medir": "<strong>Lo que todavía no se puede medir.</strong> Como no hay servidor, tampoco hay analíticas. Las cifras salen de cuántas personas tienen la app instalada y de lo que me cuenta el equipo. Lo decidí así para priorizar la privacidad. En la siguiente fase habrá que medir con datos reales.",
+    "project.mibus.ruta-title": "Hoja de ruta",
+    "project.mibus.visual-vision": "De las herramientas personales a la plataforma.",
+    "project.mibus.ruta-p1": "Pasar a la segunda fase supone un cambio grande, porque hace falta un servidor, alguien responsable de los datos y una empresa que adopte la plataforma. En la tercera fase, la mensajería en canales oficiales permitiría además sacar la comunicación de trabajo de WhatsApp y separarla de la vida personal de cada empleado.",
+    "project.mibus.aprendizajes-title": "Aprendizajes clave",
+    "project.mibus.aprendizaje-1-title": "Lo que parece hecho a ojo puede tener reglas",
+    "project.mibus.aprendizaje-1-text": "Al comparar la frecuencia de un día con el cuadrante de ese mismo día y con lo que contaban los conductores, aparecieron reglas que nadie había escrito. Comprobarlas con días reales me dio una base sólida para el producto.",
+    "project.mibus.aprendizaje-2-title": "El mejor MVP resuelve algo que la gente sufre hoy",
+    "project.mibus.aprendizaje-2-text": "La plataforma era la solución completa y el Excel demostró que la lógica funcionaba. Pero lo primero que llegó al equipo fue lo que aliviaba sus problemas del día a día. Que la gente lo use es lo que permite validar todo lo demás.",
+    "project.mibus.aprendizaje-3-title": "Trabajar con agentes de IA se parece mucho a dirigir un equipo",
+    "project.mibus.aprendizaje-3-text": "Necesitan contexto, reglas, límites y revisión. Tenerlo todo por escrito me permitió llevar sola el ritmo de un equipo entero.",
+    "project.mibus.reflexion-quote": "Decidir qué no construir todavía también es una decisión de producto.",
+    "project.mibus.reflexion-1": "Trabajar en la operación fue mi mayor ventaja y también mi mayor sesgo. Conocía el problema desde dentro, pero tenía que contrastar cada suposición con gente de otros puestos. Si empezara de nuevo, mediría desde el primer día, aunque fuera a mano. También hablaría antes de la plataforma con quienes preparan la frecuencia, porque es ahí donde más impacto tendría.",
+    "project.mibus.tipo-label": "Tipo",
+    "project.mibus.tipo": "Proyecto independiente, MVP en uso",
+    "project.mibus.cta": "Si quieres conocer más sobre cómo lidero producto con agentes de IA, hablemos.",
+    "project.mibus.nota-confidencialidad": "Proyecto independiente, sin encargo ni participación de ninguna empresa. MiBus es un nombre genérico. Las rutas, paradas, horarios, personas y datos que aparecen en las imágenes son inventados o están anonimizados. No se muestra ningún documento interno y el código no es público.",
+    "project.mibus.card-title": "MiBus: operación de buses turísticos",
+    "project.mibus.desc": "De la investigación de campo a una plataforma de gestión operativa, y un MVP móvil que usan a diario unas diez personas. Hecho en 3 meses con tres agentes de IA.",
+    "project.mibus.card-metric-1": "Usuarios diarios",
+    "project.mibus.card-metric-2": "Versiones",
+    "project.mibus.card-metric-3": "Meses",
+
+    // ============================================
     // ACCESIBILIDAD / UI MISC
     // ============================================
     "a11y.lightbox-view-image": "Ver imagen",
     "a11y.lightbox-no-description": "Sin descripción",
     "mobile.swipe-hint": "Desliza para ver más proyectos",
+    // --- Imágenes de las fichas (dic 2026) ---
+    "project.tedx.img-kit":
+      "Material de campo del equipo de observación",
+    "project.tedx.img-kit-alt":
+      "Tablillas de madera con el logo de Continuum y rotuladores de colores sobre una mesa",
+    "project.tedx.img-observador":
+      "El patio durante el evento, desde el punto de vista del observador",
+    "project.tedx.img-observador-alt":
+      "Patio del evento visto desde una planta superior, con una instalación de cuerdas rojas y asistentes",
+    "project.tedx.img-tablero":
+      "Tablero donde los asistentes dejaban sus respuestas",
+    "project.tedx.img-tablero-alt":
+      "Panel con decenas de post-its de colores bajo una pregunta al público",
+    "project.inkia.img-kit-uso":
+      "La herramienta «Las historias que necesitan…», ya trabajada por un equipo",
+    "project.inkia.img-kit-uso-alt":
+      "Lámina impresa en gran formato con columnas y post-its de colores",
+    "project.inkia.img-kit-feedback":
+      "Mapa de feedback impreso en A0 para los equipos",
+    "project.inkia.img-kit-feedback-alt":
+      "Lámina con un mapa radial: lo bueno, lo malo, nuevas ideas, preguntas y deseos",
+    "project.inkia.img-pitch":
+      "Una de las presentaciones del bootcamp",
+    "project.inkia.img-pitch-alt":
+      "Sala de trabajo con una persona presentando junto a una pantalla",
+    "project.inkia.img-grupo":
+      "Participantes del bootcamp",
+    "project.inkia.img-grupo-alt":
+      "Foto de grupo de los participantes con las camisetas del programa",
+    "project.inkia.img-ideacion":
+      "Una de las ideas, en papelógrafo",
+    "project.inkia.img-ideacion-alt":
+      "Boceto a mano en papelógrafo con post-its amarillos debajo",
+    "project.motiv.img-sesion":
+      "Sesión de trabajo con la pared de post-its",
+    "project.motiv.img-sesion-alt":
+      "Persona trabajando frente a una pared de cristal llena de post-its",
+    "project.motiv.img-test":
+      "Test del prototipo en papel",
+    "project.motiv.img-test-alt":
+      "Mujer sonriendo mientras muestra un prototipo en papel",
+    "project.motiv.img-tarjetas":
+      "Funcionalidades en tarjetas, listas para priorizar",
+    "project.motiv.img-tarjetas-alt":
+      "Tarjetas impresas con funcionalidades sobre una mesa de madera",
+    "project.motiv.img-concepto-alumna":
+      "Concepto 1: el contenido del curso llega a la alumna",
+    "project.motiv.img-concepto-alumna-alt":
+      "Viñetas de storyboard: una profesora termina la clase y una alumna piensa en la intranet",
+    "project.motiv.img-concepto-empresa":
+      "Concepto 2: la empresa que forma a sus equipos",
+    "project.motiv.img-concepto-empresa-alt":
+      "Viñeta de storyboard: Juliana piensa cómo mantener concentrados a sus equipos en las capacitaciones",
+    "project.motiv.img-plataforma":
+      "Plataforma modular: SaaS corporativo, SaaS educativo y marketplace",
+    "project.motiv.img-plataforma-alt":
+      "Diagrama de una plataforma modular con una capa metodológica y tres productos",
+    "project.spotify.img-mural":
+      "El mural de síntesis completo, difuminado a propósito: los hallazgos son del cliente",
+    "project.spotify.img-mural-alt":
+      "Mural de síntesis difuminado con columnas de post-its de colores",
+
+    // --- sunedu y sector público (SERVIR, OSIPTEL, SAT) ---
+    "project-detail.agency":
+      "Organismo",
+    "project-detail.agencies":
+      "Organismos",
+    "project-detail.format":
+      "Formato",
+    "project-detail.role-junior-sd":
+      "Service Designer junior",
+    "project-detail.format-cocreation":
+      "Talleres de co-creación",
+    "project-detail.format-training":
+      "Talleres de capacitación",
+    "badge.three-agencies":
+      "3 organismos",
+    "project.sunedu.meta-title":
+      "SUNEDU — Implementación del manual de procesos | Gabriela Ojeda Semidey",
+    "project.sunedu.hero-title":
+      "SUNEDU — Implementación del manual de procesos",
+    "project.sunedu.hero-subtitle":
+      "Un manual de procesos aprobado que había que llevar a la práctica. Ciclo completo de co-creación con el personal de atención al ciudadano, línea base medida antes de intervenir y una recomendación de fondo: pasar de diecisiete procedimientos a tres actividades.",
+    "project.sunedu.c-title":
+      "SUNEDU — Manual de procesos",
+    "project.sunedu.c-desc":
+      "Un manual de procesos aprobado que había que llevar a la práctica. Ciclo completo de co-creación con el personal de atención al ciudadano, línea base medida antes de intervenir y una recomendación de fondo: pasar de diecisiete procedimientos a tres actividades.",
+    "project.sunedu.c-m1":
+      "Procedimientos",
+    "project.sunedu.c-m2":
+      "Fases",
+    "project.sunedu.c-m3":
+      "Preguntas base",
+    "project.sunedu.contexto-p1":
+      "En 2017, desde CreativeLab, acompañamos a la unidad de atención al ciudadano de SUNEDU, la superintendencia de educación superior. Tenían un manual de gestión de procesos aprobado y querían que pasara del papel al trabajo diario de la plataforma presencial y del call center.",
+    "project.sunedu.desafio-p1":
+      "Diseñar dentro de la administración pública tiene una restricción que no existe en producto digital: no se puede cambiar el proceso porque a alguien se le ocurra una idea mejor. El proceso está normado, y lo que se puede mover es cómo lo entiende y lo ejecuta la gente que lo opera.",
+    "project.sunedu.desafio-p2":
+      "Eso cambia la pregunta de diseño. No es «qué construimos», sino «cómo conseguimos que un manual que ya existe deje de estar en un cajón». Y obliga a algo que en producto se da por hecho y en el sector público casi nunca se hace: medir si la adopción ocurrió de verdad.",
+    "project.sunedu.rol-p1":
+      "Fue uno de mis primeros proyectos como Service Designer junior, en un equipo de consultoría pequeño. Mi papel fue de apoyo mientras me formaba en la metodología.",
+    "project.sunedu.rol-item1":
+      "Apoyo en la preparación de los talleres y sus materiales.",
+    "project.sunedu.rol-item2":
+      "Acompañamiento a los grupos durante las actividades.",
+    "project.sunedu.rol-item3":
+      "Apoyo en la sistematización de los resultados de cada sesión.",
+    "project.sunedu.proceso-title":
+      "Cómo se hizo",
+    "project.sunedu.proceso-p1":
+      "Un ciclo completo de diseño colaborativo con el propio personal como participante, en dos grupos en paralelo para no dejar la atención sin cubrir. Cada taller tuvo su propia pieza de convocatoria por correo: nueve en total.",
+    "project.sunedu.t1-title":
+      "Entendimiento — octubre 2017",
+    "project.sunedu.t1-text":
+      "Visita a la plataforma de atención y al call center, y sesión de sensibilización con el equipo.",
+    "project.sunedu.t2-title":
+      "Ideación y conceptualización — noviembre 2017",
+    "project.sunedu.t2-text":
+      "Talleres con canvas propios: de los insights a las ideas, y de las ideas a conceptos y fases de cada procedimiento.",
+    "project.sunedu.t3-title":
+      "Prototipado y validación — noviembre 2017",
+    "project.sunedu.t3-text":
+      "El personal construyó y probó sus propios procedimientos antes de darlos por buenos.",
+    "project.sunedu.t4-title":
+      "Reflexión y cierre — diciembre 2017",
+    "project.sunedu.t4-text":
+      "Sesión de reflexión con el equipo e informe de implementación con la propuesta de indicadores.",
+    "project.sunedu.img-1":
+      "Mapa de proceso trabajado en el taller de conceptualización",
+    "project.sunedu.img-1-alt":
+      "Diagramas de flujo impresos sobre una mesa de taller",
+    "project.sunedu.img-2":
+      "El personal prototipando sus propios procedimientos",
+    "project.sunedu.img-2-alt":
+      "Manos construyendo prototipos con papel, cartulina y rotuladores",
+    "project.sunedu.medicion-title":
+      "Cómo se mide que un proceso se adoptó",
+    "project.sunedu.medicion-p1":
+      "El bloque anterior cuenta qué se hizo. Este cuenta la parte que casi nunca se documenta y que es la que de verdad distingue un proyecto de sector público bien llevado de un taller bonito.",
+    "project.sunedu.medicion-t1-title":
+      "1. Definir qué significa «implementado» antes de medir",
+    "project.sunedu.medicion-t1-text":
+      "Antes de preguntar nada se acordó por escrito cómo se reconocería un proceso implementado, y se fijó en tres atributos: que el desempeño sea el esperado, que las reglas se cumplan de forma natural y no por vigilancia, y que la experiencia resultante sea buena. Parece obvio y casi nunca se hace. Sin esa definición previa, cualquier resultado de la encuesta se puede leer como un éxito.",
+    "project.sunedu.medicion-t2-title":
+      "2. Una línea base antes de intervenir",
+    "project.sunedu.medicion-t2-text":
+      "Se pasó una encuesta corta al personal antes de empezar —ocho preguntas con escala de cinco puntos— para tener con qué comparar al final. Una de ellas preguntaba directamente si conocían y usaban el manual, con opciones que incluían «¿qué es eso?». Preguntarlo así, admitiendo la respuesta incómoda, es lo que hace que el dato sirva.",
+    "project.sunedu.medicion-t3-title":
+      "3. Auditar el indicador que ya existía",
+    "project.sunedu.medicion-t3-text":
+      "Antes de proponer indicadores nuevos se revisó cómo se medía ya la satisfacción, con los criterios que hacen fiable cualquier encuesta: en qué momento se pregunta y si ese instante representa toda la experiencia, quién está delante cuando el ciudadano responde, si la escala tiene una rúbrica que distinga un 2 de un 3 y si deja espacio a una opinión abierta. Revisar la métrica que ya existe, en lugar de añadir otra encima, es parte del trabajo aunque no sea la parte cómoda.",
+    "project.sunedu.medicion-t4-title":
+      "4. Recomendar menos, no más",
+    "project.sunedu.medicion-t4-text":
+      "La recomendación principal fue reducir el manual de diecisiete procedimientos a tres actividades generales, con instructivos específicos colgando de cada una. El argumento no era estético: con esa estructura, añadir o quitar un servicio deja de obligar a reescribir el manual entero. La mayor parte del valor que entregamos fue quitar, no añadir.",
+    "project.sunedu.medicion-t5-title":
+      "5. Decir dónde no llega la solución",
+    "project.sunedu.medicion-t5-text":
+      "En ideación y prototipado apareció con fuerza la tentación de digitalizarlo todo. La validación ayudó a separar lo que dependía de la unidad de lo que dependía de otras áreas, y eso quedó escrito en las conclusiones. Dejar constancia del alcance real de un proyecto es lo que evita que se le mida por lo que nunca le tocó resolver.",
+    "project.sunedu.resultados-item1":
+      "Una encuesta de línea base y otra de cierre, diseñadas para comparar el uso del manual antes y después.",
+    "project.sunedu.resultados-item2":
+      "El área de planeamiento participó en todo el proceso para poder repetir la metodología sin la consultora.",
+    "project.sunedu.resultados-item3":
+      "Propuesta de indicadores para medir la maduración del proceso, entregada como anexo del informe final.",
+    "project.sunedu.aprendizajes-p1":
+      "<strong>La resistencia no es al cambio, es a la falta de sentido.</strong> El personal de ventanilla no se oponía al manual: no entendía qué problema suyo resolvía. En cuanto construyeron ellos mismos los prototipos de sus propios procedimientos, la discusión cambió de tono.",
+    "project.sunedu.aprendizajes-p2":
+      "<strong>Co-crear no es un gesto simpático, es la estrategia de adopción.</strong> En un organismo público no puedes imponer un proceso nuevo: solo puedes conseguir que la gente lo reconozca como suyo. Que participara el área de planeamiento no fue cortesía, fue la única forma de que quedara capacidad instalada.",
+    "project.sunedu.aprendizajes-p3":
+      "<strong>Lo que haría distinto:</strong> empujar para medir más tarde, no solo al terminar. La encuesta final se pasó con el proyecto todavía caliente, y eso infla cualquier resultado. Una medición a los tres o seis meses habría dicho mucho más sobre si la adopción aguantó.",
+    "project.sunedu.cta-text":
+      "Si trabajas con administración pública o consultoría y quieres saber cómo se mide la adopción de un proceso, hablemos.",
+    "project.publico.meta-title":
+      "Sector público — Mis inicios en diseño de servicios | Gabriela Ojeda Semidey",
+    "project.publico.hero-title":
+      "Sector público — Mis inicios en diseño de servicios",
+    "project.publico.hero-subtitle":
+      "Tres proyectos con organismos del Estado peruano en CreativeLab, la etapa en la que me formé en design thinking, doble diamante y diseño de servicios, y en la que aprendí el peso de involucrar a las personas en las decisiones.",
+    "project.publico.c-title":
+      "Sector público — Mis inicios en diseño de servicios",
+    "project.publico.c-desc":
+      "Talleres de innovación y diseño de servicios con SERVIR, OSIPTEL y el SAT. De acompañar a los grupos a facilitar partes de los talleres, y resultados que llegaron hasta el recibo de las telecomunicaciones.",
+    "project.publico.c-m1":
+      "Organismos",
+    "project.publico.c-m2":
+      "Ediciones SAT",
+    "project.publico.c-m3":
+      "Participantes SERVIR",
+    "project.publico.contexto-p1":
+      "Entre 2017 y 2018 trabajé como Service Designer junior en CreativeLab, una consultora de diseño estratégico. Fue mi formación práctica en design thinking, doble diamante y diseño de servicios, aplicados en proyectos reales con organismos del Estado peruano.",
+    "project.publico.contexto-p2":
+      "Esta ficha reúne tres de esos proyectos, en orden cronológico. A lo largo de ellos mi rol pasó de acompañar a los grupos a facilitar partes de los talleres.",
+    "project.publico.sub-encargo":
+      "El encargo",
+    "project.publico.sub-rol":
+      "Mi rol",
+    "project.publico.sub-proceso":
+      "Enfoque y proceso",
+    "project.publico.sub-resultados":
+      "Resultados",
+    "project.publico.servir-title":
+      "1. SERVIR — Talleres de innovación para servidores públicos",
+    "project.publico.servir-meta":
+      "Noviembre–diciembre 2017 · Talleres de capacitación",
+    "project.publico.servir-encargo":
+      "SERVIR, la autoridad nacional del servicio civil, encargó talleres de innovación para servidores en cargos medios, en dos grupos: Ruta Alterna y MIL24. El objetivo era que los participantes aprendieran a aplicar la innovación en su día a día y en su propio puesto de trabajo.",
+    "project.publico.servir-rol":
+      "Era la más junior del equipo. Acompañaba a los grupos durante las actividades y facilité un par de los talleres.",
+    "project.publico.servir-proceso-p1":
+      "Cada grupo contaba con unas 20 personas. Durante dos meses, las sesiones se realizaron dos veces por semana, de 6 a 8 de la tarde, fuera del horario laboral. Los talleres se estructuraron sobre el doble diamante y siempre trabajaron con casos del propio trabajo de los participantes.",
+    "project.publico.servir-proceso-p2":
+      "Muchos de ellos ocupaban puestos con tareas muy repetitivas. Los talleres les dieron un espacio distinto y, sobre todo, herramientas nuevas para mejorar sus propios procesos.",
+    "project.publico.servir-res1":
+      "Quienes iniciaron los talleres los completaron, pese a realizarse fuera del horario laboral.",
+    "project.publico.servir-res2":
+      "A lo largo del programa, los participantes reportaban semana a semana los cambios que iban implementando en su trabajo.",
+    "project.publico.servir-res3":
+      "En el cierre, con la entrega de diplomas, presentaron nuevas iniciativas surgidas del proceso. Varias se implementaron posteriormente.",
+    "project.publico.img-servir":
+      "SERVIR: viaje del usuario construido en una de las sesiones",
+    "project.publico.img-servir-alt":
+      "Plantilla «Viaje del usuario» con post-its en las etapas antes, durante y después",
+    "project.publico.osiptel-title":
+      "2. OSIPTEL — El usuario y el regulador hablando el mismo idioma",
+    "project.publico.osiptel-meta":
+      "Enero–febrero 2018 · Diseño de servicios",
+    "project.publico.osiptel-encargo":
+      "OSIPTEL es el regulador de las telecomunicaciones en Perú. Con su Oficina de Servicios al Usuario trabajamos para mejorar la atención al usuario con un enfoque centrado en las personas.",
+    "project.publico.osiptel-rol":
+      "Con más implicación que en proyectos anteriores: acompañé los talleres con el equipo y participé directamente en la sesión de card sorting con usuarios.",
+    "project.publico.osiptel-proceso-p1":
+      "Los talleres se hicieron tanto con el personal de OSIPTEL como con usuarios, lo que puso frente a frente dos visiones muy distintas del mismo servicio: el personal consideraba que la información era clara, y los usuarios no entendían buena parte de las reglas del sector. El origen era el mismo en ambos casos: no se estaba hablando el mismo idioma. Incluso dentro de la institución, un mismo término tenía significados distintos en dos áreas.",
+    "project.publico.osiptel-t1-title":
+      "Lanzamiento — enero 2018",
+    "project.publico.osiptel-t1-text":
+      "Presentación del enfoque al equipo: descubrir y definir el problema antes de desarrollar soluciones.",
+    "project.publico.osiptel-t2-title":
+      "Service blueprint — febrero 2018",
+    "project.publico.osiptel-t2-text":
+      "El servicio mapeado en sala, desde lo que ve el usuario hasta los procesos internos.",
+    "project.publico.osiptel-t3-title":
+      "Taller de variables y definiciones — febrero 2018",
+    "project.publico.osiptel-t3-text":
+      "Identificación de variables y construcción de definiciones compartidas entre áreas.",
+    "project.publico.osiptel-t4-title":
+      "Card sorting con usuarios — febrero 2018",
+    "project.publico.osiptel-t4-text":
+      "Usuarios reales ordenando la información según su propia lógica, no según el organigrama.",
+    "project.publico.osiptel-res-p1":
+      "El resultado más importante fueron cambios en cómo las empresas de telecomunicaciones debían entregar el recibo de cobro a los usuarios. El recibo, hasta entonces un bloque de texto difícil de entender, se codiseñó con los participantes de los talleres, y el trabajo abrió también la conversación sobre legal design y sobre cómo presentar los contratos.",
+    "project.publico.osiptel-res1":
+      "Cambios implementados en el recibo para que los usuarios entiendan qué se les cobra y de dónde sale cada concepto.",
+    "project.publico.osiptel-res2":
+      "Vocabulario compartido entre áreas que antes usaban los mismos términos con significados distintos.",
+    "project.publico.osiptel-res-p2":
+      "El proyecto mostró que muchas mejoras no requieren grandes soluciones digitales: a veces basta con un formulario claro o con hablarle al usuario en un lenguaje que entienda.",
+    "project.publico.img-osiptel":
+      "OSIPTEL: service blueprint construido en sala",
+    "project.publico.img-osiptel-alt":
+      "Service blueprint en la pared, lleno de post-its por carriles",
+    "project.publico.sat-title":
+      "3. SAT — Talleres de design thinking",
+    "project.publico.sat-meta":
+      "2018 · Talleres de capacitación · dos ediciones",
+    "project.publico.sat-encargo":
+      "Para el Servicio de Administración Tributaria (SAT) impartimos un programa de cuatro talleres de design thinking con foco en innovación pública, estructurado sobre el doble diamante. El objetivo era que el personal aprendiera las herramientas y las aplicara en su trabajo, por lo que cada equipo trabajó sobre un problema real de su servicio.",
+    "project.publico.sat-rol":
+      "Fueron los primeros talleres en los que facilité partes de las sesiones: además de dar apoyo, me encargué de algunas explicaciones y de guiar actividades.",
+    "project.publico.sat-res1":
+      "Tras la primera edición, el SAT contrató una segunda con el mismo programa.",
+    "project.publico.sat-res2":
+      "Participantes de la primera edición asistieron a la segunda y compartieron los cambios que habían implementado en sus procesos; esa experiencia fue el motivo de la nueva contratación.",
+    "project.publico.sat-res3":
+      "El SAT solicitó también una tercera edición, que no llegó a realizarse por el cierre de la consultora.",
+    "project.publico.aprendizajes-p1":
+      "Además de la metodología, esta etapa me enseñó la importancia de los stakeholders y de involucrarlos de verdad en las decisiones.",
+    "project.publico.aprendizajes-p2":
+      "Cuando las personas participan en el proceso y sienten que el resultado es suyo, se comprometen con él, lo implementan y dan el paso extra que lo hace posible. El alcance de estos talleres era acotado, pero al trabajar con problemas de su día a día, lo aprendido terminaba aplicándose.",
+    "project.publico.aprendizajes-p3":
+      "También comprobé el valor de mostrar a equipos con trabajo muy operativo que pueden pensar de otra manera y mejorar sus propios procesos, y que a menudo la mejora más valiosa es la más sencilla.",
+    "project.publico.cta-text":
+      "Si trabajas con administración pública o consultoría y quieres hablar de diseño de servicios o de cómo involucrar a los equipos en el cambio, hablemos.",
+
   },
 
   en: {
@@ -2344,7 +2597,6 @@ const translations = {
     "nav.inicio": "Home",
     "nav.sobre-mi": "About",
     "nav.proyectos": "Projects",
-    "nav.frontend": "Frontend",
     "nav.journey": "Journey",
     "nav.contacto": "Contact",
     "nav.previous": "Previous",
@@ -2372,16 +2624,13 @@ const translations = {
     "project.link-code": "Code",
     "project.link-demo": "Demo",
     "project.link-live": "View site",
-    "project.back-home": "Back to home",
     "project.back-projects": "Back to projects",
 
     // ============================================
     // COMMON PROJECT COMPONENTS
     // ============================================
     "project-detail.view-case": "View full case",
-    "project-detail.overview": "Overview",
     "project-detail.challenge": "The challenge",
-    "project-detail.solution": "The solution",
     "project-detail.process": "Process",
     "project-detail.results": "Results",
     "project-detail.learnings": "Key learnings",
@@ -2395,8 +2644,6 @@ const translations = {
     "project-detail.location": "Location",
     "project-detail.scope": "Scope",
     "project-detail.impact": "Impact",
-    "project-detail.tech-stack": "Tech Stack",
-    "project-detail.tools": "Tools",
     "project-detail.specific-impacts": "Specific impacts:",
     "project-detail.reflections": "Reflections",
     "project-detail.visual-resources": "Visual Resources",
@@ -2431,7 +2678,6 @@ const translations = {
     "metrics.interviews": "interviews",
     "metrics.systems": "systems",
     "metrics.users": "users",
-    "metrics.projects": "projects",
     "metrics.teachers": "teachers",
     "metrics.students": "students",
 
@@ -2525,9 +2771,6 @@ const translations = {
     "skills.cat-3": "Research & validation",
     "skills.tools": "Tools",
     "skills.proof": "Seen in:",
-    "skills.legend-advanced": "Advanced",
-    "skills.legend-intermediate": "Intermediate",
-    "skills.legend-learning": "Learning",
 
     // ============================================
     // INDEX.HTML - CONTACT
@@ -3006,11 +3249,6 @@ const translations = {
 
     "project.agenda.visual-findings-desc":
       "Findings presentation in storytelling mode to communicate insights to the team and stakeholders.",
-    "project.agenda.visual-findings-caption": "Insights communication through visual narrative",
-    "project.agenda.visual-findings-1": "Carla, patients' mother",
-    "project.agenda.visual-findings-2": "Lore, Contact Center employee",
-    "project.agenda.visual-findings-3": "Oscar, the pediatrician",
-    "project.agenda.visual-findings-4": "But 'we're already patients!'",
     "project.agenda.visual-blueprint-desc":
       "Understanding the areas, the service, and how it should integrate with the clinic's existing systems.",
     "project.agenda.visual-blueprint-caption": "Complete Service Blueprint of the appointment system",
@@ -3163,7 +3401,6 @@ const translations = {
     "project.teleconsulta.visual-storytelling-title": "Findings and Insights Presentation",
     "project.teleconsulta.visual-storytelling-desc":
       "Visual storytelling with Mariana and Fernando's narrative, structured as a film with acts representing service pain points.",
-    "project.teleconsulta.visual-storytelling-caption": "Findings communicated through cinematic storytelling",
     "project.teleconsulta.visual-personas-title": "Construction of Personas",
     "project.teleconsulta.visual-personas-desc": "User profiles created from research, with their main pain points and usage context.",
     "project.teleconsulta.visual-persona-1": "Fernando - Teleconsultation user",
@@ -3485,16 +3722,11 @@ const translations = {
     // ============================================
     "badge.product": "Product",
     "badge.validated": "Validated concept",
-    "badge.four-agencies": "4 agencies",
 
     "project.motiv.desc": "Edtech product from zero: thirteen Jobs To Be Done, two product directions contrasted, and a concept validated across three sprints.",
     "project.motiv.m1": "Jobs",
     "project.motiv.m2": "Sprints",
     "project.motiv.m3": "Concepts",
-    "project.publico.desc": "Two years designing services inside public administration: citizen services, education data, telecoms and civil-service training.",
-    "project.publico.m1": "Agencies",
-    "project.publico.m2": "Regions",
-    "project.publico.m3": "Workshops",
     // --- motiv ---
     "project.motiv.hero-title":
       "Motiv — Venture Educación",
@@ -3576,117 +3808,6 @@ const translations = {
       "<strong>What I would do differently:</strong> settle the pricing question earlier. We took it to the second sprint and only to two of the four profiles; for a product that depended on selling to institutions, that conversation should have been the first, not the fourth.",
 
     // --- sector-publico ---
-    "project.publico.hero-title":
-      "Public Sector — Four government agencies",
-    "project.publico.hero-subtitle":
-      "Two years designing services inside Peru’s public administration: citizen services, education data, telecoms regulation and civil-service training. Workshops in Lima and five regions.",
-    "project.publico.cta-text":
-      "If you work with public administration or consulting and want to know how process adoption gets measured, let’s talk.",
-    "project.publico.title":
-      "Public Sector — Four government agencies",
-    "project.publico.contexto-p1":
-      "Between 2017 and 2018 I worked from a strategic design consultancy on a series of engagements for Peruvian government agencies. Four very different institutions, with one pattern in common: all of them had the process written down, and none could get their people to use it.",
-    "project.publico.contexto-p2":
-      "It is the kind of engagement closest to what a consultancy or a public administration asks for today: many stakeholders, rules you cannot bypass, and results you have to prove to someone who was not in the room.",
-    "project.publico.desafio-p1":
-      "Designing inside public administration carries a constraint digital product work does not have: you cannot change the process because someone had a better idea. The process is set by regulation, and what can move is how the people operating it understand and execute it.",
-    "project.publico.desafio-p2":
-      "That changes the design question. It is not \"what do we build\" but \"how do we get a manual that already exists out of a drawer\". And it forces something product work takes for granted and the public sector almost never does: measuring whether adoption actually happened.",
-    "project.publico.rol-p1":
-      "I joined as a Service Designer in a small consulting team, early in my career. My work was fieldwork and structure: preparing and facilitating workshops, systematising what came out of them, and turning it into the documents the agency had to be able to use afterwards without us.",
-    "project.publico.rol-item1":
-      "Preparing and facilitating co-creation workshops with civil servants.",
-    "project.publico.rol-item2":
-      "Fieldwork in Lima and in five regions of the country.",
-    "project.publico.rol-item3":
-      "Systematising results into deliverable reports for the agency.",
-    "project.publico.rol-item4":
-      "Designing the measurement instruments: baseline surveys and indicators.",
-    "project.publico.encargos-title":
-      "The four engagements",
-    "project.publico.encargos-p1":
-      "Each agency arrived with a different problem, and each one called for a different tool.",
-    "project.publico.encargos-t1-title":
-      "1. Higher education regulator — embedding a process manual",
-    "project.publico.encargos-t1-text":
-      "The most complete engagement of the period. The citizen services unit had an approved process management manual that nobody actually used. The work was a full collaborative design cycle — understanding, problem definition, ideation, conceptualisation, prototyping and validation — with the counter and call-centre staff themselves as participants, not as study subjects. It opened with a Scope Canvas where management, planning and supervisors put in writing what each expected from the project, and closed with a systematisation report and a proposed set of indicators.",
-    "project.publico.encargos-t2-title":
-      "2. Telecoms regulator — blueprint and information architecture",
-    "project.publico.encargos-t2-text":
-      "Here the work was tighter and more technical: a service blueprint, a workshop to identify variables and build shared definitions — because the same term meant different things in two areas of the same building — and card sorting with real users to organise information by their logic rather than by the org chart. The definitions workshop is one of those that look like bureaucracy and save months: without shared vocabulary no blueprint survives.",
-    "project.publico.encargos-t3-title":
-      "3. Ministry of Education — regional field research",
-    "project.publico.encargos-t3-text":
-      "For the education statistics portal there was requirements gathering alongside a research centre, two verb-elicitation workshops — what the user actually does with the data, expressed as actions rather than features — and focus groups. Plus real fieldwork: Arequipa, Moyobamba, Huancavelica, Yurimaguas and Tacna. Designing a data tool for an entire country from a capital-city office is the fastest way to build something that only works in the capital.",
-    "project.publico.encargos-t4-title":
-      "4. Civil service authority — training public managers",
-    "project.publico.encargos-t4-text":
-      "Working sessions with public managers in training, inside their development programmes. The shortest of the four and the one that most changes your perspective: teaching design methods to the people making decisions inside government multiplies reach far more than applying them yourself on one project.",
-    "project.publico.c1-title": "Higher-education regulator — Process manual",
-    "project.publico.c1-desc": "An approved process manual nobody used. A full co-creation cycle with frontline citizen-service staff, a baseline measured before intervening, and one core recommendation: go from seventeen procedures to three activities.",
-    "project.publico.c1-m1": "Procedures",
-    "project.publico.c1-m2": "Phases",
-    "project.publico.c1-m3": "Baseline questions",
-    "project.publico.c2-title": "Telecom regulator — Blueprint and shared vocabulary",
-    "project.publico.c2-desc": "The same term meant different things in two departments of the same institution. A shared-definitions workshop, a service blueprint and card sorting with users to organise information around their logic rather than the org chart.",
-    "project.publico.c2-m1": "Deliverable",
-    "project.publico.c2-m2": "With users",
-    "project.publico.c2-m3": "Definitions",
-    "project.publico.c3-title": "Ministry of Education — Field research across regions",
-    "project.publico.c3-desc": "Requirements for the national education-statistics portal, built outside the capital: focus groups, workshops translating features into what users actually do with the data, and fieldwork in five regions.",
-    "project.publico.c3-m1": "Regions",
-    "project.publico.c3-m2": "Workshops",
-    "project.publico.c3-m3": "National portal",
-    "project.publico.c4-title": "Civil service authority — Training public-sector leaders",
-    "project.publico.c4-desc": "Working sessions with public-sector leaders in training, within their development programmes: service design methods in the hands of the people who make decisions inside the state.",
-    "project.publico.c4-m1": "Format",
-    "project.publico.c4-m2": "Audience",
-    "project.publico.c4-m3": "Method",
-    "project.publico.c4-v1": "Workshops",
-    "project.publico.c4-v2": "Leaders",
-    "project.publico.c4-v3": "Design",
-    "project.publico.medicion-title":
-      "How to measure that a process was adopted",
-    "project.publico.medicion-p1":
-      "The previous block covers what was done. This one covers the part that is almost never documented, and the one that actually separates a well-run public sector project from a nice-looking workshop.",
-    "project.publico.medicion-t1-title":
-      "1. Define what \"implemented\" means before measuring",
-    "project.publico.medicion-t1-text":
-      "Before asking anything, we agreed in writing how an implemented process would be recognised, and settled on three attributes: performance is as expected, rules are followed naturally rather than under supervision, and the resulting experience is good. It sounds obvious and it is almost never done. Without that prior definition, any survey result can be read as a success.",
-    "project.publico.medicion-t2-title":
-      "2. A baseline before intervening",
-    "project.publico.medicion-t2-text":
-      "A short survey went out to staff before we started — eight questions on a five-point scale — so there would be something to compare against at the end. One asked directly whether they knew and used the manual, with options including \"what is that?\". Asking it that way, allowing for the uncomfortable answer, is what makes the data useful.",
-    "project.publico.medicion-t3-title":
-      "3. Audit the indicator that already existed",
-    "project.publico.medicion-t3-text":
-      "The agency already measured satisfaction and had been scoring well. The final report documented why that number was not reliable: it is taken at a single moment that does not represent the whole experience, it is asked of the citizen in front of the officer who just served them, the scale has no rubric distinguishing a 2 from a 3, and it collects no open feedback. Telling a client their favourite metric is biased is not comfortable, and it is exactly the job.",
-    "project.publico.medicion-t4-title":
-      "4. Recommend less, not more",
-    "project.publico.medicion-t4-text":
-      "The main recommendation was to cut the manual from seventeen procedures to three general activities, with specific instructions hanging off each. The argument was not aesthetic: with that structure, adding or removing a service no longer forces a rewrite of the whole manual. Most of the value we delivered was in taking away, not adding.",
-    "project.publico.medicion-t5-title":
-      "5. Say where the solution does not reach",
-    "project.publico.medicion-t5-text":
-      "In ideation and prototyping the temptation to digitise everything showed up strongly. Validation showed digitising solved nothing while service turnaround still depended on areas outside the unit. That went into the conclusions: much of what is visible at the counter originates far earlier and outside its remit. Putting on record what the project cannot fix is what stops it being judged by it.",
-    "project.publico.resultados-p1":
-      "The results of this period are the kind that do not show up in a screenshot:",
-    "project.publico.resultados-item1":
-      "The process manual went from filed document to used reference, measured by survey before and after.",
-    "project.publico.resultados-item2":
-      "The agency kept the methodology in-house: the planning office took part throughout so they could repeat it without the consultancy.",
-    "project.publico.resultados-item3":
-      "A proposed indicator set to measure process maturity, delivered as an annex to the final report.",
-    "project.publico.resultados-item4":
-      "Shared vocabulary between areas that had been using the same terms with different meanings.",
-    "project.publico.resultados-item5":
-      "Field research across five regions, not only the capital.",
-    "project.publico.aprendizajes-p1":
-      "<strong>The resistance is not to change, it is to the lack of sense.</strong> Counter staff were not opposed to the manual: they could not see which of their problems it solved. As soon as they built the prototypes of their own procedures themselves, the conversation changed tone.",
-    "project.publico.aprendizajes-p2":
-      "<strong>Co-creation is not a nice gesture, it is the adoption strategy.</strong> In a public agency you cannot impose a new process: you can only get people to recognise it as theirs. Having the planning office take part was not courtesy, it was the only way to leave capability behind.",
-    "project.publico.aprendizajes-p3":
-      "<strong>What I would do differently:</strong> push to measure later, not only at the end. The final survey went out with the project still warm, and that inflates any result. A measurement at three or six months would have said far more about whether adoption held.",
 
 
     // ============================================
@@ -3694,7 +3815,7 @@ const translations = {
     // ============================================
     "project.lumi.mgmt-title": "Product decisions",
     "project.lumi.mgmt-intro":
-      "Lumi started as a competition concept and ended up as working code. In between sits a list of decisions I made myself, with no client to approve them and no team to blame. Here they are.",
+      "Lumi started as an academic project and ended up as working code. In between sits a list of decisions I made myself, with no client to approve them and no team to blame. Here they are.",
     "project.lumi.mgmt-1-title": "1. The first move was cutting, not adding",
     "project.lumi.mgmt-1-text":
       "The original concept had blockchain with redeemable tokens, personality profiling crossed with life stage, predictive AI and behavioural analytics. All of it stayed out of the first version, and I wrote it into the spec that plainly: \"this version will NOT use blockchain\". Not because it was a bad idea, but because none of those pieces could be built or validated in the time available, and an MVP that depends on technology you do not command is not an MVP, it is a promise. What remained: three pages, five learning profiles, and a rewards system with no chain behind it.",
@@ -4469,7 +4590,7 @@ const translations = {
     // LUMI PROJECT
     // ============================================
 
-    "project.lumi.hero-title": "Lumi — From hackathon concept to a product with a scope",
+    "project.lumi.hero-title": "Lumi — From academic project to a product with a scope",
     "project.lumi.hero-subtitle":
       "An education concept with blockchain, predictive AI and a full backend on paper. The product decision was not what to build, it was what not to build yet — and writing that down before starting.",
 
@@ -4483,7 +4604,7 @@ const translations = {
 
     // Challenge
     "project.lumi.challenge-text":
-      "A hackathon concept does not fail for lack of ideas, it fails from excess. The question was not how to make Lumi adapt to each person — that was already answered on paper — but what the smallest version was that still proved the idea holds up, and how we would know whether it had.",
+      "An academic project does not fail for lack of ideas, it fails from excess. The question was not how to make Lumi adapt to each person — that was already answered on paper — but what the smallest version was that still proved the idea holds up, and how we would know whether it had.",
 
     // Role
     "project.lumi.role-text":
@@ -4536,19 +4657,6 @@ const translations = {
     "project.lumi.process-4-tech": "<strong>Technologies:</strong> HTML, CSS, JavaScript, React (planned)",
 
     // Value Proposition
-    "project.lumi.value-title": "Lumi transforms learning into an exciting, personal, and accessible experience.",
-    "project.lumi.value-1-title": "Paths Tailored to You",
-    "project.lumi.value-1-text":
-      "No more generic content. Lumi identifies how you learn best and creates personalized paths based on your cognitive style, interests, and pace. Your path is unique.",
-    "project.lumi.value-2-title": "Real Rewards",
-    "project.lumi.value-2-text":
-      "LumiCoins aren't virtual medals: they're redeemable for mentorships with experts, premium resources, verified certificates, and scholarships. Your effort has tangible value.",
-    "project.lumi.value-3-title": "For Every Style",
-    "project.lumi.value-3-text":
-      "From 12-year-old students to young adults 25+. School subjects, life skills (adulting), and academic reinforcement all on one platform.",
-    "project.lumi.value-4-title": "AI in Service of the Learner",
-    "project.lumi.value-4-text":
-      "From personalization to predictive analytics for anticipating dropout, every innovation enhances the human experience without losing the warmth of guidance.",
 
     // The 5 Styles
     "project.lumi.styles-title": "The five learning profiles",
@@ -4582,24 +4690,9 @@ const translations = {
     "project.lumi.coins-step-2-text": "The balance accumulates and persists between sessions. Built, with local persistence instead of a backend, by the scope decision.",
     "project.lumi.coins-step-3-title": "Redeem",
     "project.lumi.coins-step-3-text": "Redemption for mentoring, resources or certificates. Designed and simulated, not built: it depends on agreements that do not exist yet.",
-    "project.lumi.coins-item-1": "Mentorships with experts in your area of interest",
-    "project.lumi.coins-item-2": "Premium educational resources (books, courses, tools)",
-    "project.lumi.coins-item-3": "Verified certificates that validate your learning",
-    "project.lumi.coins-item-4": "Discounts on specialized programs",
-    "project.lumi.coins-item-5": "Partial scholarships for external training",
     "project.lumi.coins-highlight": "Of the three steps, the first two are product and the third is still a hypothesis. Saying so is more useful than showing the whole loop as though it were solved.",
 
     // Differentiators
-    "project.lumi.diff-1":
-      "5 Learning Styles: A unique personalization system that adapts content based on how you process information (visual, auditory, kinesthetic, logical, collaborative)",
-    "project.lumi.diff-2":
-      "LumiCoins with real value: A reward system redeemable for mentorships, premium resources, certificates, and scholarships",
-    "project.lumi.diff-3": "Dynamic paths: Experiences that continuously adapt based on progress, profile, and user feedback",
-    "project.lumi.diff-4":
-      "Adulting + Academics: Combines traditional subjects with real-life skills (taxes, personal finance, professional life)",
-    "project.lumi.diff-5": "Technology + Humanity: Combines advanced AI with close, empathetic human guidance",
-    "project.lumi.diff-6":
-      "Total accessibility: Designed for multiple devices and profiles, from digital natives to people with low tech affinity",
 
     // Results
     "project.lumi.result-1-value": "Personalized learning styles",
@@ -4648,11 +4741,427 @@ const translations = {
     // Sidebar
     "sidebar.interested-text-lumi": "If you want to know more about my work with AI and strategic design, let's talk.",
     // ============================================
+    // PROJECT: MIBUS
+    // ============================================
+    "project.mibus.badge-mvp": "MVP in use",
+    "project.mibus.badge-type": "Product + AI",
+    "project.mibus.hero-title": "MiBus, operations management for tour buses",
+    "project.mibus.hero-subtitle": "A product project of my own. I started by researching the operation from the inside, designed a management platform and ended up launching a mobile MVP that about ten people use every day. It took three months and 17 versions, and I did it on my own with the help of three AI agents.",
+    "project.mibus.pais": "Spain",
+    "project.mibus.equipo-corto": "1 person + 3 AI agents",
+    "project.mibus.contexto-title": "Context",
+    "project.mibus.contexto-p1": "At a tour bus company, every departure depends on a lot of people knowing where they need to be and when. Every morning someone puts together the day's schedule by hand: which bus leaves at what time, and with which driver, guide and attendant. They usually do it very early, often outside their own shift, juggling shifts, rotations, breaks and the drivers' maximum hours. Then they send it as an image to a WhatsApp group and everyone looks for their own name.",
+    "project.mibus.contexto-p2": "The team worked with spreadsheets, personal WhatsApp and a separate clock-in app. None of them was designed to be used out on the street. Mistakes happened when information moved from one to the next: from the roster to the schedule, from the schedule to the group, and from the group to whatever the person on shift remembered.",
+    "project.mibus.contexto-p3": "<strong>MiBus is an independent project.</strong> It came out of my own experience working in the operation. The company didn't commission it and wasn't involved in it.",
+    "project.mibus.visual-hero": "The main MiBus screen in light and dark mode.",
+    "project.mibus.desafio-title": "The challenge",
+    "project.mibus.desafio-text": "How could I take manual tasks off dispatchers and street staff, tasks that rely on memory and break every time something changes? And how could I start with something I could build on my own, without access to the company's systems and without handing data to third parties?",
+    "project.mibus.visual-plantas": "Each role only sees their own deck of the bus. The other one is a blind spot.",
+    "project.mibus.rol-title": "My role in the project",
+    "project.mibus.rol-p1": "The idea, the direction and the execution were mine. As <strong>Product Owner and Product Designer</strong> I ran the discovery, uncovered and validated the rules behind the operation, designed the platform and decided what came first. Then I built the MVP by directing three AI agents. I gave each of them a specific role and clear limits.",
+    "project.mibus.rol-equipo-title": "<strong>The team:</strong>",
+    "project.mibus.rol-equipo-1": "Me, as Product Owner and Product Designer.",
+    "project.mibus.rol-equipo-2": "Dani, UX/UI agent. Took my base design all the way to a full UI kit.",
+    "project.mibus.rol-equipo-3": "Cris, tourism content agent. Researched every place and wrote and checked the scripts for each stop.",
+    "project.mibus.rol-equipo-4": "Revi, development agent. Wrote the code, tested it and ran a security audit on every version.",
+    "project.mibus.rol-resp-title": "<strong>What I was responsible for:</strong>",
+    "project.mibus.rol-resp-1": "Researching the operation through one-to-one and group interviews, observation and analysis of how the work gets done.",
+    "project.mibus.rol-resp-2": "Working out the rules used to assign staff and checking them against real days.",
+    "project.mibus.rol-resp-3": "Designing the platform: journeys, service blueprint, profiles, permissions matrix and backlog.",
+    "project.mibus.rol-resp-4": "Cutting the scope of the platform MVP and choosing which pain points to tackle first.",
+    "project.mibus.rol-resp-5": "Creating the app's base design and the UI kit requirements.",
+    "project.mibus.rol-resp-6": "Setting up the agents with context, product rules, limits and acceptance criteria.",
+    "project.mibus.rol-resp-7": "Reviewing and approving every delivery, testing with users and deciding when to release.",
+    "project.mibus.proceso-title": "Approach and process",
+    "project.mibus.proceso-intro": "I wasn't thinking about an app at first. I wanted to automate the daily schedule. Each phase narrowed the problem down until I found a first piece I could build and put in the team's hands.",
+    "project.mibus.proceso-1-title": "1. Discovery from the inside",
+    "project.mibus.proceso-1-text": "Qualitative research in real day-to-day work:",
+    "project.mibus.proceso-1-item-1": "6 one-to-one interviews and 4 group sessions with drivers, guides, attendants, sales staff and dispatchers.",
+    "project.mibus.proceso-1-item-2": "Observation across full shifts.",
+    "project.mibus.proceso-1-item-3": "Analysis of how shifts, departures and daily notices are organised.",
+    "project.mibus.proceso-1-item-4": "A service blueprint with one lane per profile and four journeys: passenger, attendant and guide, driver and dispatcher.",
+    "project.mibus.proceso-2-title": "2. The rules behind the schedule",
+    "project.mibus.proceso-2-text": "The schedule looked like guesswork, but it followed rules. Departures repeat, buses and staff rotate in fairly stable patterns, and each driver's hours come from their first and last loop. <strong>When I applied those rules to the roster for a specific day, I got the same schedule that had actually been used that day.</strong> What the rules don't cover are breakdowns, absences or a closed street, and that's where the dispatcher has to make the call.",
+    "project.mibus.proceso-3-title": "3. First prototype in Excel",
+    "project.mibus.proceso-3-text": "Before thinking about an app, I tested the rules in a spreadsheet. You only had to enter which bus ran each departure and how many passengers it carried, and the rest was calculated automatically. I gave it to a dispatcher to try out. It confirmed that the logic worked. It also made it clear that a spreadsheet doesn't reach someone who's out on the street with their phone.",
+    "project.mibus.proceso-4-title": "4. Designing the platform",
+    "project.mibus.proceso-4-text": "I documented the full product. I defined thirteen profiles based on the real structure of the operation, a permissions matrix that separates who does the work from who approves it, and a backlog of 53 stories across seven epics. For the platform MVP I kept 17 stories and one specific goal: <em>the day's schedule builds itself, stays up to date during the shift and the whole team can see it</em>.",
+    "project.mibus.proceso-5-title": "5. MiBus, starting with each role's pain points",
+    "project.mibus.proceso-5-text": "The platform needs a server, user accounts, the team's personal data and a company willing to adopt it. Until that existed, every role still had daily problems that could be eased from a phone, offline and without sharing data. That's what MiBus was built for, and also to find out with the team whether the project had legs.",
+    "project.mibus.proceso-5-text-2": "At first I thought of it as an app. But I couldn't publish it on the App Store, and most of the team uses an iPhone. So it came out in two versions: an Android app and a web app that you open in Chrome and save as a shortcut on your home screen.",
+    "project.mibus.proceso-6-title": "6. Building and launching with AI agents",
+    "project.mibus.proceso-6-item-1": "3 user tests before the first launch.",
+    "project.mibus.proceso-6-item-2": "A test before every version, during real shifts.",
+    "project.mibus.proceso-6-item-3": "Code review and a data migration test on every delivery.",
+    "project.mibus.proceso-6-item-4": "17 versions in 3 months, organised around what the team kept asking for.",
+    "project.mibus.servicio-title": "The service from the inside",
+    "project.mibus.servicio-intro": "The blueprint follows a working day in seven phases, with one lane for each profile. Almost every failure shows up when information moves from one tool to another. The journeys show each profile's day, and the passenger journey shows how all of this ends up affecting the person who buys the ticket.",
+    "project.mibus.visual-blueprint": "Service blueprint with seven phases, one lane per profile and eight failure points.",
+    "project.mibus.visual-journey-pasajero": "Passenger journey. They board excited and the experience goes downhill.",
+    "project.mibus.visual-journey": "Attendant and guide journey. Same bus, very different days.",
+    "project.mibus.visual-journey-conductor": "Driver journey. Part of their work doesn't show up on any schedule.",
+    "project.mibus.visual-journey-dispatcher": "Dispatcher journey, the role carrying the heaviest load.",
+    "project.mibus.oportunidades-title": "Opportunity map",
+    "project.mibus.oportunidades-p1": "The research produced a list of everything that could be improved in each role. To decide where to start, I looked for the strongest pain points in each role and focused on the ones I could ease right away with a tool on their phone.",
+    "project.mibus.oportunidades-item-1": "<strong>Attendants and guides: how many seats are left.</strong> Before reaching a stop they need to know whether they can take people on, and how many. It was one of the problems that came up most in the interviews. That's where the per-deck occupancy counter came from.",
+    "project.mibus.oportunidades-item-2": "<strong>Sales staff: commissions.</strong> They had no tool to keep track of them. Some kept their own spreadsheet and others did the maths by hand at the end of the month to check they were right. That's where the daily sales log came from.",
+    "project.mibus.oportunidades-item-3": "<strong>The whole team: working hours.</strong> The roster is a fairly complex spreadsheet that only tells you which shift you have each day. To find out what time you start and finish, you have to look that shift up somewhere else. MiBus shows you your days off and your hours for each day directly.",
+    "project.mibus.oportunidades-item-4": "<strong>Attendants and guides: an overloaded service.</strong> On weekend mornings the service gets overwhelmed. They needed ideas to encourage people to get off at certain stops and somewhere to note down what to tell passengers when traffic is heavy. That's how the stop scripts came about, the last piece we added.",
+    "project.mibus.oportunidades-p2": "What was left for the platform, like the automatic schedule or official messaging, needs shared data and the company's involvement.",
+    "project.mibus.visual-oportunidades": "What's already built, the platform MVP and what would come next.",
+    "project.mibus.decisiones-title": "Product decisions",
+    "project.mibus.decisiones-1-title": "1. Start with everyday pain points",
+    "project.mibus.decisiones-1-text": "The automatic schedule would have had the biggest impact on the operation, but it depended on the company. Meanwhile, every role had everyday problems I could ease without waiting for anyone: free seats for attendants and guides, commissions for sales staff and working hours for everyone. On top of that, I had to do it without exposing data and while laying the groundwork for the platform.",
+    "project.mibus.decisiones-2-title": "2. Offline and without accounts",
+    "project.mibus.decisiones-2-text": "Out on the street the connection drops a lot, and the team didn't want to sign up or hand over their data. That's why, in both versions, everything is stored on the phone itself and nothing is uploaded to the internet. That cuts the security risk a lot.",
+    "project.mibus.decisiones-2-text-2": "The Android app has two advantages the web version can't offer. You can use the volume buttons to add and remove seats without looking at the screen. And, if you allow it, it reminds you of your start time, finish time and lunch break. Every version is checked to make sure the app doesn't request internet permission, doesn't use external libraries and that no update deletes data.",
+    "project.mibus.decisiones-3-title": "3. The number that matters, nice and big",
+    "project.mibus.decisiones-3-text": "At the stop everyone asks how many people fit. That's why free seats are the biggest number on the screen. Alerts have three states, each with a single meaning, and when the bus is full the add button is disabled.",
+    "project.mibus.visual-contador": "You count per deck and every tap updates the free seats.",
+    "project.mibus.visual-bus-lleno": "Almost-full alert. Once it's full, the add button is disabled.",
+    "project.mibus.visual-salimos": "One tap on the “Salimos” (We're off) button copies the departure message.",
+    "project.mibus.decisiones-4-title": "4. The app suggests, the person decides",
+    "project.mibus.decisiones-4-text": "This principle applies to both the app and the platform. In MiBus, the route is worked out from the shift and the time, and the departure message writes itself. In the platform, the system suggests the schedule and the dispatcher decides what to do with the exceptions.",
+    "project.mibus.decisiones-5-title": "5. Whoever does the work isn't whoever approves it",
+    "project.mibus.decisiones-5-text": "In the first version of the permissions, every approval went through a single person, and that slowed the operation down. In the final version approvals are split across levels and follow three rules. Nobody needs approval from someone more junior. Whoever approves has to be on shift. And if a request gets no answer, it moves up to the next level on its own.",
+    "project.mibus.ia-title": "How I worked with AI agents",
+    "project.mibus.ia-p1": "The agents did the work and I made the product decisions. To keep everything consistent between them and from one session to the next, I relied on three practices:",
+    "project.mibus.ia-item-1": "<strong>Rules in writing.</strong> I kept a document with the product principles and the contents of each version. Each agent checked it before starting work and flagged anything I asked for that went against a rule.",
+    "project.mibus.ia-item-2": "<strong>Separate roles.</strong> Each agent had its own job and its own limits.",
+    "project.mibus.ia-item-3": "<strong>Review at every step.</strong> Nothing was coded without my approval, and nothing was released until I had tested it during a real shift.",
+    "project.mibus.visual-equipo": "One Product Owner and three AI agents, following the same cycle for every version.",
+    "project.mibus.diseno-title": "From base design to UI kit",
+    "project.mibus.diseno-p1": "The app's base design is mine: how the screens are organised, what information comes first and the visual direction. I designed it to be understood in two seconds, in bright sunlight and with the bus moving. My requirements were used to create the UI kit for version 2.0, which has three themes, fixed colours for each state, a clear button hierarchy and touch targets of at least 48 px.",
+    "project.mibus.visual-antes-despues": "On the left, version 1.x. On the right, 2.x with the new UI kit.",
+    "project.mibus.visual-frecuencia": "The day's schedule with the next three departures.",
+    "project.mibus.visual-confirmar": "Before saving, the app shows what the change will look like.",
+    "project.mibus.visual-libres": "Free seats, the biggest number on the screen.",
+    "project.mibus.visual-temas": "The three themes, light mode on top and dark mode below.",
+    "project.mibus.resultados-title": "Results",
+    "project.mibus.metrica-1": "People use it every day, without it being an official tool",
+    "project.mibus.metrica-2": "Versions in 3 months",
+    "project.mibus.metrica-3": "Research sessions",
+    "project.mibus.metrica-4": "Stories in the platform MVP",
+    "project.mibus.impactos-title": "What has changed:",
+    "project.mibus.impacto-1": "Occupancy on both decks is visible at all times, without walking through the bus.",
+    "project.mibus.impacto-2": "The next three departures are always in view, with a countdown.",
+    "project.mibus.impacto-3": "The departure message is generated with one tap, in the format the team uses.",
+    "project.mibus.impacto-4": "People have picked it up on their own. It's already used in three different roles because colleagues recommend it to each other.",
+    "project.mibus.impacto-5": "The assignment rules are documented and checked against real days, ready to be automated.",
+    "project.mibus.impacto-6": "The platform is fully designed, with its MVP defined and its roadmap.",
+    "project.mibus.resultados-medir": "<strong>What can't be measured yet.</strong> With no server, there are no analytics either. The figures come from how many people have the app installed and from what the team tells me. I chose it that way to put privacy first. The next phase will need to measure with real data.",
+    "project.mibus.ruta-title": "Roadmap",
+    "project.mibus.visual-vision": "From personal tools to the platform.",
+    "project.mibus.ruta-p1": "Moving to the second phase is a big change, because it needs a server, someone responsible for the data and a company that adopts the platform. In the third phase, messaging in official channels would also take work communication out of WhatsApp and keep it separate from each employee's personal life.",
+    "project.mibus.aprendizajes-title": "Key learnings",
+    "project.mibus.aprendizaje-1-title": "What looks like guesswork can have rules",
+    "project.mibus.aprendizaje-1-text": "Comparing one day's schedule with that same day's roster and with what the drivers told me revealed rules nobody had written down. Checking them against real days gave me a solid foundation for the product.",
+    "project.mibus.aprendizaje-2-title": "The best MVP solves something people struggle with today",
+    "project.mibus.aprendizaje-2-text": "The platform was the complete solution and the spreadsheet proved the logic worked. But the first thing that reached the team was what eased their day-to-day problems. People actually using it is what makes it possible to validate everything else.",
+    "project.mibus.aprendizaje-3-title": "Working with AI agents is a lot like leading a team",
+    "project.mibus.aprendizaje-3-text": "They need context, rules, limits and review. Having everything in writing let me keep up the pace of a whole team on my own.",
+    "project.mibus.reflexion-quote": "Deciding what not to build yet is also a product decision.",
+    "project.mibus.reflexion-1": "Working in the operation was my biggest advantage and also my biggest bias. I knew the problem from the inside, but I had to check every assumption with people in other roles. If I started again, I would measure from day one, even by hand. I would also talk about the platform sooner with the people who put the schedule together, because that's where it would have the most impact.",
+    "project.mibus.tipo-label": "Type",
+    "project.mibus.tipo": "Independent project, MVP in use",
+    "project.mibus.cta": "If you'd like to know more about how I lead product with AI agents, let's talk.",
+    "project.mibus.nota-confidencialidad": "Independent project, not commissioned by or involving any company. MiBus is a generic name. The routes, stops, schedules, people and data shown in the images are made up or anonymised. No internal documents are shown and the code is not public.",
+    "project.mibus.card-title": "MiBus: tour bus operations",
+    "project.mibus.desc": "From field research to a full operations platform, and a mobile MVP that about ten people use every day. Built in 3 months with three AI agents.",
+    "project.mibus.card-metric-1": "Daily users",
+    "project.mibus.card-metric-2": "Versions",
+    "project.mibus.card-metric-3": "Months",
+
+    // ============================================
     // ACCESSIBILITY / UI MISC
     // ============================================
     "a11y.lightbox-view-image": "View image",
     "a11y.lightbox-no-description": "No description",
     "mobile.swipe-hint": "Swipe to see more projects",
+    // --- Imágenes de las fichas (dic 2026) ---
+    "project.tedx.img-kit":
+      "The observation team’s field kit",
+    "project.tedx.img-kit-alt":
+      "Wooden clipboards with the Continuum logo and colour markers on a table",
+    "project.tedx.img-observador":
+      "The courtyard during the event, from the observer’s vantage point",
+    "project.tedx.img-observador-alt":
+      "Event courtyard seen from an upper floor, with a red rope installation and attendees",
+    "project.tedx.img-tablero":
+      "Board where attendees left their answers",
+    "project.tedx.img-tablero-alt":
+      "Panel with dozens of colourful sticky notes under a question to the audience",
+    "project.inkia.img-kit-uso":
+      "The “Stories they need…” tool, already worked on by a team",
+    "project.inkia.img-kit-uso-alt":
+      "Large-format printed sheet with columns and colourful sticky notes",
+    "project.inkia.img-kit-feedback":
+      "Feedback map printed in A0 for the teams",
+    "project.inkia.img-kit-feedback-alt":
+      "Sheet with a radial map: the good, the bad, new ideas, questions and wishes",
+    "project.inkia.img-pitch":
+      "One of the bootcamp presentations",
+    "project.inkia.img-pitch-alt":
+      "Workspace with a person presenting next to a screen",
+    "project.inkia.img-grupo":
+      "Bootcamp participants",
+    "project.inkia.img-grupo-alt":
+      "Group photo of the participants in the programme T-shirts",
+    "project.inkia.img-ideacion":
+      "One of the ideas, on a flip chart",
+    "project.inkia.img-ideacion-alt":
+      "Hand-drawn sketch on a flip chart with yellow sticky notes below",
+    "project.motiv.img-sesion":
+      "Working session at the sticky-note wall",
+    "project.motiv.img-sesion-alt":
+      "Person working at a glass wall covered in sticky notes",
+    "project.motiv.img-test":
+      "Testing the paper prototype",
+    "project.motiv.img-test-alt":
+      "Woman smiling while showing a paper prototype",
+    "project.motiv.img-tarjetas":
+      "Features on cards, ready to prioritise",
+    "project.motiv.img-tarjetas-alt":
+      "Printed feature cards on a wooden table",
+    "project.motiv.img-concepto-alumna":
+      "Concept 1: the course content reaches the student",
+    "project.motiv.img-concepto-alumna-alt":
+      "Storyboard panels: a teacher ends the class and a student thinks about the intranet",
+    "project.motiv.img-concepto-empresa":
+      "Concept 2: the company training its teams",
+    "project.motiv.img-concepto-empresa-alt":
+      "Storyboard panel: Juliana wonders how to keep her teams focused during training",
+    "project.motiv.img-plataforma":
+      "Modular platform: corporate SaaS, education SaaS and marketplace",
+    "project.motiv.img-plataforma-alt":
+      "Diagram of a modular platform with a methodology layer and three products",
+    "project.spotify.img-mural":
+      "The full synthesis board, deliberately blurred: the findings belong to the client",
+    "project.spotify.img-mural-alt":
+      "Blurred synthesis board with columns of colourful sticky notes",
+
+    // --- sunedu y sector público (SERVIR, OSIPTEL, SAT) ---
+    "project-detail.agency":
+      "Agency",
+    "project-detail.agencies":
+      "Agencies",
+    "project-detail.format":
+      "Format",
+    "project-detail.role-junior-sd":
+      "Junior Service Designer",
+    "project-detail.format-cocreation":
+      "Co-creation workshops",
+    "project-detail.format-training":
+      "Training workshops",
+    "badge.three-agencies":
+      "3 agencies",
+    "project.sunedu.meta-title":
+      "SUNEDU — Putting a process manual into practice | Gabriela Ojeda Semidey",
+    "project.sunedu.hero-title":
+      "SUNEDU — Putting a process manual into practice",
+    "project.sunedu.hero-subtitle":
+      "An approved process manual that needed to move into practice. A full co-creation cycle with frontline citizen-service staff, a baseline measured before intervening, and one core recommendation: go from seventeen procedures to three activities.",
+    "project.sunedu.c-title":
+      "SUNEDU — Process manual",
+    "project.sunedu.c-desc":
+      "An approved process manual that needed to move into practice. A full co-creation cycle with frontline citizen-service staff, a baseline measured before intervening, and one core recommendation: go from seventeen procedures to three activities.",
+    "project.sunedu.c-m1":
+      "Procedures",
+    "project.sunedu.c-m2":
+      "Phases",
+    "project.sunedu.c-m3":
+      "Baseline questions",
+    "project.sunedu.contexto-p1":
+      "In 2017, at CreativeLab, we worked with the citizen services unit of SUNEDU, Peru’s higher-education regulator. They had an approved process management manual and wanted it to move from paper into the day-to-day work of the in-person service desk and the call centre.",
+    "project.sunedu.desafio-p1":
+      "Designing inside public administration carries a constraint digital product work does not have: you cannot change the process because someone had a better idea. The process is set by regulation, and what can move is how the people operating it understand and execute it.",
+    "project.sunedu.desafio-p2":
+      "That changes the design question. It is not \"what do we build\" but \"how do we get a manual that already exists out of a drawer\". And it forces something product work takes for granted and the public sector almost never does: measuring whether adoption actually happened.",
+    "project.sunedu.rol-p1":
+      "This was one of my first projects as a junior Service Designer, in a small consultancy team. My role was a supporting one while I learned the methodology.",
+    "project.sunedu.rol-item1":
+      "Support in preparing the workshops and their materials.",
+    "project.sunedu.rol-item2":
+      "Supporting the groups during the activities.",
+    "project.sunedu.rol-item3":
+      "Helping to synthesise the outputs of each session.",
+    "project.sunedu.proceso-title":
+      "How it was done",
+    "project.sunedu.proceso-p1":
+      "A full collaborative design cycle with the staff themselves as participants, in two parallel groups so the service desk was never left uncovered. Each workshop had its own email invitation: nine in total.",
+    "project.sunedu.t1-title":
+      "Understanding — October 2017",
+    "project.sunedu.t1-text":
+      "A visit to the service desk and the call centre, and an awareness session with the team.",
+    "project.sunedu.t2-title":
+      "Ideation and conceptualisation — November 2017",
+    "project.sunedu.t2-text":
+      "Workshops with purpose-built canvases: from insights to ideas, and from ideas to concepts and the phases of each procedure.",
+    "project.sunedu.t3-title":
+      "Prototyping and validation — November 2017",
+    "project.sunedu.t3-text":
+      "Staff built and tested their own procedures before signing them off.",
+    "project.sunedu.t4-title":
+      "Reflection and close — December 2017",
+    "project.sunedu.t4-text":
+      "A reflection session with the team and an implementation report including the proposed indicators.",
+    "project.sunedu.img-1":
+      "Process map worked on in the conceptualisation workshop",
+    "project.sunedu.img-1-alt":
+      "Printed process flow diagrams on a workshop table",
+    "project.sunedu.img-2":
+      "Staff prototyping their own procedures",
+    "project.sunedu.img-2-alt":
+      "Hands building prototypes with paper, card and markers",
+    "project.sunedu.medicion-title":
+      "How to measure that a process was adopted",
+    "project.sunedu.medicion-p1":
+      "The previous block covers what was done. This one covers the part that is almost never documented, and the one that actually separates a well-run public sector project from a nice-looking workshop.",
+    "project.sunedu.medicion-t1-title":
+      "1. Define what \"implemented\" means before measuring",
+    "project.sunedu.medicion-t1-text":
+      "Before asking anything, we agreed in writing how an implemented process would be recognised, and settled on three attributes: performance is as expected, rules are followed naturally rather than under supervision, and the resulting experience is good. It sounds obvious and it is almost never done. Without that prior definition, any survey result can be read as a success.",
+    "project.sunedu.medicion-t2-title":
+      "2. A baseline before intervening",
+    "project.sunedu.medicion-t2-text":
+      "A short survey went out to staff before we started — eight questions on a five-point scale — so there would be something to compare against at the end. One asked directly whether they knew and used the manual, with options including \"what is that?\". Asking it that way, allowing for the uncomfortable answer, is what makes the data useful.",
+    "project.sunedu.medicion-t3-title":
+      "3. Audit the indicator that already existed",
+    "project.sunedu.medicion-t3-text":
+      "Before proposing new indicators, we reviewed how satisfaction was already being measured, against the criteria that make any survey reliable: when the question is asked and whether that moment represents the whole experience, who is present when the citizen answers, whether the scale has a rubric that tells a 2 from a 3, and whether it leaves room for open feedback. Reviewing the metric that already exists, rather than stacking another on top, is part of the job even when it is not the comfortable part.",
+    "project.sunedu.medicion-t4-title":
+      "4. Recommend less, not more",
+    "project.sunedu.medicion-t4-text":
+      "The main recommendation was to cut the manual from seventeen procedures to three general activities, with specific instructions hanging off each. The argument was not aesthetic: with that structure, adding or removing a service no longer forces a rewrite of the whole manual. Most of the value we delivered was in taking away, not adding.",
+    "project.sunedu.medicion-t5-title":
+      "5. Say where the solution does not reach",
+    "project.sunedu.medicion-t5-text":
+      "In ideation and prototyping the temptation to digitise everything showed up strongly. Validation helped separate what depended on the unit from what depended on other areas, and that went into the conclusions. Putting a project’s real scope on record is what stops it being judged by what it was never meant to solve.",
+    "project.sunedu.resultados-item1":
+      "A baseline and a closing survey, designed to compare how the manual was used before and after.",
+    "project.sunedu.resultados-item2":
+      "The planning office took part throughout so the methodology could be repeated without the consultancy.",
+    "project.sunedu.resultados-item3":
+      "A proposed indicator set to measure process maturity, delivered as an annex to the final report.",
+    "project.sunedu.aprendizajes-p1":
+      "<strong>The resistance is not to change, it is to the lack of sense.</strong> Counter staff were not opposed to the manual: they could not see which of their problems it solved. As soon as they built the prototypes of their own procedures themselves, the conversation changed tone.",
+    "project.sunedu.aprendizajes-p2":
+      "<strong>Co-creation is not a nice gesture, it is the adoption strategy.</strong> In a public agency you cannot impose a new process: you can only get people to recognise it as theirs. Having the planning office take part was not courtesy, it was the only way to leave capability behind.",
+    "project.sunedu.aprendizajes-p3":
+      "<strong>What I would do differently:</strong> push to measure later, not only at the end. The final survey went out with the project still warm, and that inflates any result. A measurement at three or six months would have said far more about whether adoption held.",
+    "project.sunedu.cta-text":
+      "If you work with public administration or consulting and want to know how process adoption gets measured, let’s talk.",
+    "project.publico.meta-title":
+      "Public sector — My start in service design | Gabriela Ojeda Semidey",
+    "project.publico.hero-title":
+      "Public sector — My start in service design",
+    "project.publico.hero-subtitle":
+      "Three projects with Peruvian government agencies at CreativeLab: the stage where I trained in design thinking, the double diamond and service design, and learned how much it matters to involve people in decisions.",
+    "project.publico.c-title":
+      "Public sector — My start in service design",
+    "project.publico.c-desc":
+      "Innovation and service design workshops with SERVIR, OSIPTEL and SAT. From supporting the groups to facilitating parts of the workshops, with results that reached the telecom bill.",
+    "project.publico.c-m1":
+      "Agencies",
+    "project.publico.c-m2":
+      "SAT editions",
+    "project.publico.c-m3":
+      "SERVIR participants",
+    "project.publico.contexto-p1":
+      "Between 2017 and 2018 I worked as a junior Service Designer at CreativeLab, a strategic design consultancy. It was my hands-on training in design thinking, the double diamond and service design, applied in real projects with Peruvian government agencies.",
+    "project.publico.contexto-p2":
+      "This page brings together three of those projects, in chronological order. Across them my role grew from supporting the groups to facilitating parts of the workshops.",
+    "project.publico.sub-encargo":
+      "The brief",
+    "project.publico.sub-rol":
+      "My role",
+    "project.publico.sub-proceso":
+      "Approach and process",
+    "project.publico.sub-resultados":
+      "Results",
+    "project.publico.servir-title":
+      "1. SERVIR — Innovation workshops for public servants",
+    "project.publico.servir-meta":
+      "November–December 2017 · Training workshops",
+    "project.publico.servir-encargo":
+      "SERVIR, Peru’s national civil service authority, commissioned innovation workshops for middle-management public servants, in two groups: Ruta Alterna and MIL24. The goal was for participants to learn to apply innovation in their day-to-day work and in their own roles.",
+    "project.publico.servir-rol":
+      "I was the most junior member of the team. I supported the groups during the activities and facilitated a couple of the workshops.",
+    "project.publico.servir-proceso-p1":
+      "Each group had around 20 people. For two months, sessions ran twice a week from 6 to 8 pm, outside working hours. The workshops were structured around the double diamond and always worked on cases from the participants’ own jobs.",
+    "project.publico.servir-proceso-p2":
+      "Many of them held roles with highly repetitive tasks. The workshops gave them a different kind of space and, above all, new tools to improve their own processes.",
+    "project.publico.servir-res1":
+      "Everyone who started the workshops completed them, even though they ran outside working hours.",
+    "project.publico.servir-res2":
+      "Throughout the programme, participants reported week by week the changes they were putting into practice in their work.",
+    "project.publico.servir-res3":
+      "At the closing session, with the award of diplomas, they presented new initiatives that came out of the process. Several were implemented afterwards.",
+    "project.publico.img-servir":
+      "SERVIR: user journey built in one of the sessions",
+    "project.publico.img-servir-alt":
+      "“User journey” template with sticky notes across before, during and after",
+    "project.publico.osiptel-title":
+      "2. OSIPTEL — Getting users and the regulator to speak the same language",
+    "project.publico.osiptel-meta":
+      "January–February 2018 · Service design",
+    "project.publico.osiptel-encargo":
+      "OSIPTEL is Peru’s telecommunications regulator. With its User Services Office we worked to improve user support with a people-centred approach.",
+    "project.publico.osiptel-rol":
+      "With more involvement than in earlier projects: I supported the workshops with the team and took part directly in the card sorting session with users.",
+    "project.publico.osiptel-proceso-p1":
+      "The workshops were held both with OSIPTEL staff and with users, which put two very different views of the same service side by side: staff felt the information was clear, while users did not understand many of the sector’s rules. The root cause was the same in both cases: they were not speaking the same language. Even inside the institution, the same term meant different things in two departments.",
+    "project.publico.osiptel-t1-title":
+      "Kick-off — January 2018",
+    "project.publico.osiptel-t1-text":
+      "Presenting the approach to the team: discover and define the problem before developing solutions.",
+    "project.publico.osiptel-t2-title":
+      "Service blueprint — February 2018",
+    "project.publico.osiptel-t2-text":
+      "The service mapped in the room, from what the user sees to the internal processes.",
+    "project.publico.osiptel-t3-title":
+      "Variables and definitions workshop — February 2018",
+    "project.publico.osiptel-t3-text":
+      "Identifying variables and building shared definitions across departments.",
+    "project.publico.osiptel-t4-title":
+      "Card sorting with users — February 2018",
+    "project.publico.osiptel-t4-text":
+      "Real users organising the information by their own logic, not by the org chart.",
+    "project.publico.osiptel-res-p1":
+      "The most important result was a set of changes to how telecom companies had to present the bill to their customers. The bill, until then a hard-to-read block of text, was co-designed with the workshop participants, and the work also opened the conversation about legal design and how contracts are presented.",
+    "project.publico.osiptel-res1":
+      "Changes implemented in the bill so users understand what they are being charged and where each item comes from.",
+    "project.publico.osiptel-res2":
+      "Shared vocabulary between areas that had been using the same terms with different meanings.",
+    "project.publico.osiptel-res-p2":
+      "The project showed that many improvements do not need large digital solutions: sometimes a clear form, or speaking to users in language they understand, is enough.",
+    "project.publico.img-osiptel":
+      "OSIPTEL: service blueprint built in the room",
+    "project.publico.img-osiptel-alt":
+      "Service blueprint on the wall, filled with sticky notes by lane",
+    "project.publico.sat-title":
+      "3. SAT — Design thinking workshops",
+    "project.publico.sat-meta":
+      "2018 · Training workshops · two editions",
+    "project.publico.sat-encargo":
+      "For the Tax Administration Service (SAT) we delivered a programme of four design thinking workshops focused on public innovation, structured around the double diamond. The goal was for staff to learn the tools and apply them in their work, so each team worked on a real problem from its own service.",
+    "project.publico.sat-rol":
+      "These were the first workshops in which I facilitated parts of the sessions: beyond supporting, I led some of the explanations and guided activities.",
+    "project.publico.sat-res1":
+      "After the first edition, SAT commissioned a second one with the same programme.",
+    "project.publico.sat-res2":
+      "Participants from the first edition attended the second and shared the changes they had implemented in their processes; that experience was the reason for the new contract.",
+    "project.publico.sat-res3":
+      "SAT also requested a third edition, which did not take place because the consultancy was closing.",
+    "project.publico.aprendizajes-p1":
+      "Beyond the methodology, this stage taught me the importance of stakeholders and of genuinely involving them in decisions.",
+    "project.publico.aprendizajes-p2":
+      "When people take part in the process and feel the result is theirs, they commit to it, implement it and go the extra step that makes it happen. These workshops had a limited scope, but because they worked on day-to-day problems, what people learned ended up being applied.",
+    "project.publico.aprendizajes-p3":
+      "I also saw the value of showing teams with very operational work that they can think differently and improve their own processes, and that the most valuable improvement is often the simplest.",
+    "project.publico.cta-text":
+      "If you work in public administration or consulting and want to talk about service design or how to bring teams along with change, let’s talk.",
+
   },
 };
 

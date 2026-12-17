@@ -518,9 +518,9 @@
                             <h2 data-i18n="project.upc.problems-title">Del Problema a la Solución</h2>
                         </div>
                         <div class="block-content">
-                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0;">
+                            <div class="compare-grid">
                                 <div>
-                                    <h3 style="color: #dc3545; margin-bottom: 1rem;" data-i18n="project.upc.problems-current-title">❌ Problemáticas del Espacio Actual</h3>
+                                    <h3 class="compare-grid__title compare-grid__title--problem" data-i18n="project.upc.problems-current-title">❌ Problemáticas del Espacio Actual</h3>
                                     <ul class="content-list">
                                         <li data-i18n="project.upc.problems-item-1">No se encuentra rápidamente el área de admisión al ingresar</li>
                                         <li data-i18n="project.upc.problems-item-2">Ingreso genera sensación de asfixia por disposición de muebles</li>
@@ -532,7 +532,7 @@
                                     </ul>
                                 </div>
                                 <div>
-                                    <h3 style="color: #28a745; margin-bottom: 1rem;" data-i18n="project.upc.discoveries-title">✅ Descubrimientos en Testeo del Prototipo</h3>
+                                    <h3 class="compare-grid__title compare-grid__title--solution" data-i18n="project.upc.discoveries-title">✅ Descubrimientos en Testeo del Prototipo</h3>
                                     <ul class="content-list">
                                         <li data-i18n="project.upc.discoveries-item-1">Pared con folletería de todas las carreras sorprendió positivamente</li>
                                         <li data-i18n="project.upc.discoveries-item-2">Los clientes se sentían mucho más cómodos en salas pequeñas</li>
@@ -891,30 +891,30 @@
 
     <!-- Project Navigation -->
     <section class="project-navigation">
-        <div class="container">
-            <div class="project-nav__grid">
-                <a href="cubico.html" class="project-nav__item project-nav__item--prev">
-                    <i class="fas fa-arrow-left" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-left"></use></svg></i>
-                    <div>
-                        <span class="project-nav__label" data-i18n="nav.previous">Anterior</span>
-                        <span class="project-nav__title">Cubico - Improve Your Energy</span>
-                    </div>
-                </a>
-                
-                <a href="../todos-proyectos.html" class="btn btn--primary">
-                    <i class="fas fa-th" aria-hidden="true"><svg class="ico" width="0.875em" height="1em" focusable="false"><use href="#ic-th"></use></svg></i>
-                    <span data-i18n="nav.view-all">Ver todos</span>
-                </a>
-                
-                <a href="mincetur.html" class="project-nav__item project-nav__item--next">
-                    <div>
-                        <span class="project-nav__label" data-i18n="nav.next">Siguiente</span>
-                        <span class="project-nav__title">MINCETUR - Construcción Futura</span>
-                    </div>
-                    <i class="fas fa-arrow-right" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-right"></use></svg></i>
-                </a>
+      <div class="container">
+        <div class="project-nav__grid">
+          <a href="clinica-agenda-web.html" class="project-nav__item project-nav__item--prev">
+            <i class="fas fa-arrow-left" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-left"></use></svg></i>
+            <div>
+              <span class="project-nav__label" data-i18n="nav.previous">Anterior</span>
+              <span class="project-nav__title"><span data-i18n="project.agenda.hero-title">Clínica Alemana de Santiago – Agenda Web</span></span>
             </div>
+          </a>
+
+          <a href="../todos-proyectos.html" class="btn btn--primary">
+            <i class="fas fa-th" aria-hidden="true"><svg class="ico" width="0.875em" height="1em" focusable="false"><use href="#ic-th"></use></svg></i>
+            <span data-i18n="nav.view-all">Ver todos</span>
+          </a>
+
+          <a href="motiv.html" class="project-nav__item project-nav__item--next">
+            <div>
+              <span class="project-nav__label" data-i18n="nav.next">Siguiente</span>
+              <span class="project-nav__title">Motiv - <span data-i18n="project.motiv.title">Venture Educación</span></span>
+            </div>
+            <i class="fas fa-arrow-right" aria-hidden="true"><svg class="ico" width="1.0em" height="1em" focusable="false"><use href="#ic-arrow-right"></use></svg></i>
+          </a>
         </div>
+      </div>
     </section>
 
     <section class="back-to-top-section">
