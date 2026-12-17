@@ -475,8 +475,19 @@ nav {
   z-index: 10;
 }
 
+/* El desplazamiento al pasar el raton lo hace la flecha, no el enlace: un
+   transform en el enlace lo convierte en bloque contenedor de su ::after, y la
+   superposicion que hace clicable toda la tarjeta se encoge al tamano del
+   enlace justo entre el mousedown y el mouseup (el clic se perdia). */
 .project-link:hover {
   color: var(--primary-hover);
+}
+
+.project-link > i {
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover > i {
   transform: translateX(2px);
 }
 
@@ -517,16 +528,6 @@ nav {
 .project-card {
   height: 100%;
   transition: all var(--transition-base);
-}
-
-.project-card-link:hover .project-card {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
-  border-color: var(--primary);
-}
-
-.project-card-link:hover .project-card__banner {
-  transform: scale(1.05);
 }
 
 /* Variantes por categoría */
@@ -579,29 +580,6 @@ nav {
 .project-card[data-category="sector-publico"] .project-card__meta i,
 .project-card[data-category="sector-publico"] .project-link {
   color: var(--sector-publico);
-}
-
-/* ================================
-   NOTIFICATIONS
-   ================================ */
-.copy-notification {
-  position: fixed;
-  bottom: 2rem;
-  right: 2rem;
-  background: var(--success);
-  color: white;
-  padding: 1rem 1.5rem;
-  border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  box-shadow: var(--shadow-xl);
-  z-index: var(--z-tooltip);
-  animation: slideInUp var(--duration-base) ease;
-}
-
-.copy-notification.hidden {
-  display: none;
 }
 
 /* ================================
@@ -671,17 +649,7 @@ nav {
   .btn {
     width: 100%;
   }
-
-  .copy-notification {
-    left: 1rem;
-    right: 1rem;
-    bottom: 1rem;
-  }
 }
-
-/* ================================
-   MICRO-INTERACCIONES
-   ================================ */
 
 /* ================================
    SKILL PILLS - Hover con tooltip de nivel
@@ -691,76 +659,72 @@ nav {
   overflow: visible;
 }
 
-.skill-pill::before {
-  content: attr(data-level);
-  position: absolute;
-  bottom: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%) translateY(-5px);
-  background: var(--slate-900);
-  color: white;
-  padding: 0.5rem 0.75rem;
-  border-radius: var(--radius-md);
-  font-size: 0.75rem;
-  font-weight: 600;
-  white-space: nowrap;
-  opacity: 0;
-  visibility: hidden;
-  transition: all var(--transition-fast);
-  pointer-events: none;
-  z-index: 1000;
-  box-shadow: var(--shadow-lg);
-}
+/* Los tooltips solo existen donde hay raton: en pantallas tactiles no hay
+   hover que los muestre, y aun ocultos (visibility: hidden) ocupan sitio y
+   generaban desborde horizontal en movil cuando la pastilla queda en el borde. */
+@media (hover: hover) and (pointer: fine) {
+  .skill-pill::before {
+    content: attr(data-level);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%) translateY(-5px);
+    background: var(--slate-900);
+    color: white;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    pointer-events: none;
+    z-index: 1000;
+    box-shadow: var(--shadow-lg);
+  }
 
-.skill-pill::after {
-  content: "";
-  position: absolute;
-  bottom: calc(100% + 4px);
-  left: 50%;
-  transform: translateX(-50%);
-  width: 0;
-  height: 0;
-  border-left: 6px solid transparent;
-  border-right: 6px solid transparent;
-  border-top: 6px solid var(--slate-900);
-  opacity: 0;
-  visibility: hidden;
-  transition: all var(--transition-fast);
-  pointer-events: none;
-  z-index: 1000;
-}
+  .skill-pill::after {
+    content: "";
+    position: absolute;
+    bottom: calc(100% + 4px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid var(--slate-900);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    pointer-events: none;
+    z-index: 1000;
+  }
 
-.skill-pill:hover::before,
-.skill-pill:hover::after {
-  opacity: 1;
-  visibility: visible;
-  transform: translateX(-50%) translateY(0);
-}
+  .skill-pill:hover::before,
+  .skill-pill:hover::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+  }
 
-/* Colores del tooltip según nivel */
-.skill-pill--advanced:hover::before {
-  background: var(--success);
-}
+  /* Colores del tooltip según nivel */
+  .skill-pill--advanced:hover::before {
+    background: var(--success);
+  }
 
-.skill-pill--advanced:hover::after {
-  border-top-color: var(--success);
-}
+  .skill-pill--advanced:hover::after {
+    border-top-color: var(--success);
+  }
 
-.skill-pill--intermediate:hover::before {
-  background: var(--warning);
-  color: var(--slate-900);
-}
+  .skill-pill--learning:hover::before {
+    background: var(--info);
+  }
 
-.skill-pill--intermediate:hover::after {
-  border-top-color: var(--warning);
-}
-
-.skill-pill--learning:hover::before {
-  background: var(--info);
-}
-
-.skill-pill--learning:hover::after {
-  border-top-color: var(--info);
+  .skill-pill--learning:hover::after {
+    border-top-color: var(--info);
+  }
 }
 
 /* ================================

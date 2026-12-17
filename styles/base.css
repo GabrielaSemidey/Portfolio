@@ -37,6 +37,8 @@
   --success-text: #047857;
   --warning: #f59e0b;
   --error: #ef4444;
+  /* rojo que cumple AA como texto sobre fondo claro (6,47:1) */
+  --error-text: #b91c1c;
   --info: #6366f1;
 
   /* Color Journey */
@@ -321,18 +323,6 @@ strong {
   display: none !important;
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* Scroll reveal animations */
 /* Solo se esconde si el JS esta vivo: sin JS el contenido se ve igual */
 .js .scroll-reveal {
@@ -355,27 +345,6 @@ strong {
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes slideInUp {
-  from {
-    transform: translateY(100px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.5;
   }
 }
 
@@ -402,10 +371,6 @@ strong {
 
 .animate-fadeIn {
   animation: fadeIn var(--duration-slow) ease forwards;
-}
-
-.animate-pulse {
-  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
 
 /* Delays para animaciones en cadena */

@@ -284,74 +284,6 @@
 }
 
 /* ==========================================
-   💎 PROPUESTA DE VALOR - GRID 2x2
-   ========================================== */
-
-.value-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-  margin-top: 24px;
-}
-
-.value-card {
-  background: var(--white);
-  border: 2px solid var(--gray-light);
-  border-radius: 16px;
-  padding: 24px 16px;
-  text-align: center;
-  transition: all 0.3s ease;
-  position: relative;
-}
-
-.value-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 32px rgba(38, 198, 218, 0.2);
-  border-color: var(--lumi-primary);
-}
-
-.value-card__icon {
-  width: 60px;
-  height: 60px;
-  margin: 0 auto 20px;
-  background: rgba(38, 198, 218, 0.08);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.3s ease;
-}
-
-.value-card:hover .value-card__icon {
-  background: var(--lumi-primary);
-  transform: scale(1.1);
-}
-
-.value-card__icon i {
-  font-size: 36px;
-  color: var(--lumi-primary);
-  transition: color 0.3s ease;
-}
-
-.value-card:hover .value-card__icon i {
-  color: white;
-}
-
-.value-card__title {
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--lumi-navy);
-  margin-bottom: 12px;
-}
-
-.value-card__description {
-  font-size: 12px;
-  color: var(--gray-text);
-  line-height: 1.2;
-  margin: 0;
-}
-
-/* ==========================================
    💰 SISTEMA LUMICOINS - TIMELINE HORIZONTAL
    ========================================== */
 
@@ -440,105 +372,6 @@
   color: var(--gray-text);
   line-height: 1.5;
   margin: 0;
-}
-
-/* Acordeón de canjes */
-.lumicoins-rewards {
-  margin-top: 48px;
-}
-
-.rewards-accordion {
-  background: white;
-  border: 2px solid var(--gray-light);
-  border-radius: 16px;
-  overflow: hidden;
-  transition: all 0.3s ease;
-}
-
-.rewards-accordion:hover {
-  border-color: var(--lumi-primary);
-}
-
-.rewards-accordion__header {
-  padding: 20px 24px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: white;
-  transition: background 0.3s ease;
-}
-
-.rewards-accordion__header:hover {
-  background: rgba(38, 198, 218, 0.03);
-}
-
-.rewards-accordion__title {
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--lumi-navy);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0;
-}
-
-.rewards-accordion__title i {
-  color: var(--lumi-primary);
-}
-
-.rewards-accordion__icon {
-  font-size: 20px;
-  color: var(--lumi-primary);
-  transition: transform 0.3s ease;
-}
-
-.rewards-accordion.active .rewards-accordion__icon {
-  transform: rotate(180deg);
-}
-
-.rewards-accordion__content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.3s ease;
-}
-
-.rewards-accordion.active .rewards-accordion__content {
-  max-height: 500px;
-}
-
-.rewards-list {
-  padding: 24px;
-  list-style: none;
-  margin: 0;
-  background: white;
-}
-
-.rewards-list li {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--gray-light);
-  font-size: 15px;
-  color: var(--gray-text);
-  padding-left: 32px;
-  position: relative;
-}
-
-.rewards-list li:last-child {
-  border-bottom: none;
-}
-
-.rewards-list li::before {
-  content: "→";
-  position: absolute;
-  left: 0;
-  color: var(--lumi-primary);
-  font-weight: 700;
-  font-size: 18px;
-}
-
-.rewards-list li strong {
-  color: var(--lumi-navy);
-  font-weight: 700;
 }
 
 /* Highlight text limpio */
@@ -663,10 +496,6 @@
     gap: 16px;
   }
 
-  .value-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .ai-tools-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -696,11 +525,6 @@
     font-size: 28px;
   }
 
-  .value-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
   .lumicoins-timeline {
     flex-direction: column;
     gap: 24px;
@@ -715,14 +539,6 @@
     width: 56px;
     height: 56px;
     font-size: 24px;
-  }
-
-  .rewards-accordion__content {
-    max-height: none;
-  }
-
-  .rewards-accordion.active .rewards-accordion__content {
-    max-height: none;
   }
 
   .ai-tools-grid {
@@ -745,15 +561,9 @@
    ========================================== */
 
 .learning-card:focus-visible,
-.value-card:focus-visible,
 .ai-tool-card:focus-visible {
   outline: 3px solid var(--lumi-primary);
   outline-offset: 4px;
-}
-
-.rewards-accordion__header:focus-visible {
-  outline: 3px solid var(--lumi-primary);
-  outline-offset: -3px;
 }
 
 /* Reducir animaciones para usuarios con preferencias de movimiento reducido */
