@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 120 1200 640" role="img" aria-labelledby="plantas-t plantas-d" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <title id="plantas-t" data-i18n="project.mibus.diagram-plantas-title">Cada rol ve solo su planta</title>
+  <desc id="plantas-d" data-i18n="project.mibus.diagram-plantas-desc">Corte lateral simplificado de un bus turístico de dos plantas, con la de arriba descubierta. A la izquierda, el guía va arriba: ve la planta de arriba y la de abajo es su punto ciego. A la derecha, el monitor va abajo junto a la puerta: ve la planta de abajo y la de arriba es su punto ciego.</desc>
+  <defs>
+    <!-- Rayado para el punto ciego (no depende solo del color) -->
+    <pattern id="pl-rayado" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#94a3b8" stroke-width="3"/>
+    </pattern>
+    <!-- Persona genérica -->
+    <symbol id="pl-persona" viewBox="0 0 40 80">
+      <circle cx="20" cy="12" r="11"/>
+      <path d="M4 80 V42 a16 16 0 0 1 32 0 V80 Z"/>
+    </symbol>
+    <!-- Ojo (zona visible) y ojo tachado (punto ciego) -->
+    <symbol id="pl-ojo" viewBox="0 0 24 24">
+      <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+    </symbol>
+    <symbol id="pl-ojo-no" viewBox="0 0 24 24">
+      <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M4 4l16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <!-- Bus de dos plantas, corte lateral -->
+    <g id="pl-bus" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round">
+      <rect x="0" y="70" width="460" height="190" rx="16"/>
+      <path d="M0 110 H460"/>
+      <path d="M2 50 H458 M2 50 V70 M76 50 V70 M152 50 V70 M228 50 V70 M304 50 V70 M380 50 V70 M458 50 V70" stroke-linecap="round"/>
+      <rect x="110" y="130" width="70" height="52" rx="8" fill="#ffffff"/>
+      <rect x="195" y="130" width="70" height="52" rx="8" fill="#ffffff"/>
+      <rect x="280" y="130" width="70" height="52" rx="8" fill="#ffffff"/>
+      <rect x="365" y="130" width="70" height="52" rx="8" fill="#ffffff"/>
+      <rect x="22" y="126" width="62" height="134" rx="6" fill="#ffffff"/>
+      <circle cx="120" cy="262" r="26" fill="#0f172a"/>
+      <circle cx="120" cy="262" r="9" fill="#ffffff" stroke="none"/>
+      <circle cx="370" cy="262" r="26" fill="#0f172a"/>
+      <circle cx="370" cy="262" r="9" fill="#ffffff" stroke="none"/>
+    </g>
+  </defs>
+  <rect y="120" width="1200" height="640" fill="#f8fafc"/>
+  <g transform="translate(60 140)">
+    <rect width="520" height="540" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="28" y="46" font-size="22" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-panel-guia"><tspan x="28">Guía · planta de arriba</tspan></text>
+    <g transform="translate(30 90)">
+      <path d="M14 30 H446 a14 14 0 0 1 14 14 V110 H0 V44 a14 14 0 0 1 14 -14 Z" fill="#ccfbf1"/>
+      <path d="M0 110 H460 V244 a16 16 0 0 1 -16 16 H16 a16 16 0 0 1 -16 -16 Z" fill="url(#pl-rayado)"/>
+      <use href="#pl-bus"/>
+      <use href="#pl-persona" x="300" y="42" width="34" height="68" fill="#0f766e"/>
+      <g transform="translate(18 -12)">
+        <rect width="210" height="34" rx="17" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+        <use href="#pl-ojo" x="12" y="7" width="20" height="20" color="#0f766e"/>
+        <text x="40" y="23" font-size="16" font-weight="600" fill="#0f766e" data-i18n="project.mibus.diagram-plantas-zona-visible"><tspan x="40">Zona visible</tspan></text>
+      </g>
+      <g transform="translate(150 196)">
+        <rect width="210" height="34" rx="17" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <use href="#pl-ojo-no" x="12" y="7" width="20" height="20" color="#0f172a"/>
+        <text x="40" y="23" font-size="16" font-weight="600" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-punto-ciego"><tspan x="40">Punto ciego</tspan></text>
+      </g>
+      <g transform="translate(340 -6)">
+        <rect width="100" height="30" rx="15" fill="#0f766e"/>
+        <text x="50" y="20" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" data-i18n="project.mibus.diagram-plantas-rol-guia"><tspan x="50">Guía</tspan></text>
+      </g>
+    </g>
+    <text x="28" y="466" font-size="17" fill="#5c6a7d" data-i18n="project.mibus.diagram-plantas-nota-guia"><tspan x="28">Narra el recorrido desde arriba.</tspan><tspan x="28" dy="1.2em">Abajo no ve cuántas plazas quedan.</tspan></text>
+  </g>
+  <g transform="translate(620 140)">
+    <rect width="520" height="540" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="28" y="46" font-size="22" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-panel-monitor"><tspan x="28">Monitor · planta de abajo</tspan></text>
+    <g transform="translate(30 90)">
+      <path d="M14 30 H446 a14 14 0 0 1 14 14 V110 H0 V44 a14 14 0 0 1 14 -14 Z" fill="url(#pl-rayado)"/>
+      <path d="M0 110 H460 V244 a16 16 0 0 1 -16 16 H16 a16 16 0 0 1 -16 -16 Z" fill="#efe4f3"/>
+      <use href="#pl-bus"/>
+      <use href="#pl-persona" x="35" y="178" width="36" height="72" fill="#5b2c6f"/>
+      <g transform="translate(18 -12)">
+        <rect width="210" height="34" rx="17" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <use href="#pl-ojo-no" x="12" y="7" width="20" height="20" color="#0f172a"/>
+        <text x="40" y="23" font-size="16" font-weight="600" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-punto-ciego"><tspan x="40">Punto ciego</tspan></text>
+      </g>
+      <g transform="translate(150 196)">
+        <rect width="210" height="34" rx="17" fill="#ffffff" stroke="#5b2c6f" stroke-width="2"/>
+        <use href="#pl-ojo" x="12" y="7" width="20" height="20" color="#5b2c6f"/>
+        <text x="40" y="23" font-size="16" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-plantas-zona-visible"><tspan x="40">Zona visible</tspan></text>
+      </g>
+      <g transform="translate(70 300)">
+        <rect width="120" height="30" rx="15" fill="#5b2c6f"/>
+        <text x="60" y="20" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" data-i18n="project.mibus.diagram-plantas-rol-monitor"><tspan x="60">Monitor</tspan></text>
+      </g>
+    </g>
+    <text x="28" y="466" font-size="17" fill="#5c6a7d" data-i18n="project.mibus.diagram-plantas-nota-monitor"><tspan x="28">Atiende la puerta desde abajo.</tspan><tspan x="28" dy="1.2em">Arriba no ve cuántas plazas quedan.</tspan></text>
+  </g>
+  <g transform="translate(60 712)">
+    <rect width="28" height="28" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="40" y="20" font-size="16" font-weight="500" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-leyenda-guia"><tspan x="40">Zona visible del guía</tspan></text>
+    <rect x="360" width="28" height="28" rx="8" fill="#efe4f3" stroke="#5b2c6f" stroke-width="2"/>
+    <text x="400" y="20" font-size="16" font-weight="500" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-leyenda-monitor"><tspan x="400">Zona visible del monitor</tspan></text>
+    <rect x="720" width="28" height="28" rx="8" fill="url(#pl-rayado)" stroke="#0f172a" stroke-width="2"/>
+    <text x="760" y="20" font-size="16" font-weight="500" fill="#0f172a" data-i18n="project.mibus.diagram-plantas-leyenda-punto-ciego"><tspan x="760">Punto ciego (rayado)</tspan></text>
+  </g>
+</svg>

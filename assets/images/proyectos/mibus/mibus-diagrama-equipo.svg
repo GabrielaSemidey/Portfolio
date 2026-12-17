@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 120 1200 740" role="img" aria-labelledby="equipo-t equipo-d" font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+  <title id="equipo-t" data-i18n="project.mibus.diagram-equipo-title">Cómo trabajamos</title>
+  <desc id="equipo-d" data-i18n="project.mibus.diagram-equipo-desc">Arriba, la Product Owner. Debajo, sus tres agentes de IA, entrenados y delimitados por ella: Dani, de UX/UI, que lleva el diseño base hasta el UI kit; Cris, guía turístico, que investiga lugares, escribe los guiones y verifica los datos; y Revi, programador, que se encarga del código, las pruebas y la auditoría de seguridad. Debajo, el ciclo de cada versión en seis pasos: reglas, auditoría de código, prueba de migración, prueba en turno real, publicación (primero Android y luego la web) y novedades y manual. El ciclo se repite en cada versión.</desc>
+  <defs>
+    <symbol id="eq-persona" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="4" fill="currentColor"/>
+      <path d="M4 22v-3a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v3z" fill="currentColor"/>
+    </symbol>
+    <symbol id="eq-ia" viewBox="0 0 24 24">
+      <path d="M12 2l2.3 6.4L21 11l-6.7 2.6L12 20l-2.3-6.4L3 11l6.7-2.6z" fill="currentColor"/>
+      <path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z" fill="currentColor"/>
+    </symbol>
+    <marker id="eq-flecha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M1 1l8 4-8 4" fill="none" stroke="#5c6a7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect y="120" width="1200" height="740" fill="#f8fafc"/>
+  <g stroke="#cbd5e1" stroke-width="2" fill="none">
+    <path d="M600 260 V300 H250 V330"/>
+    <path d="M600 260 V330"/>
+    <path d="M600 300 H950 V330"/>
+  </g>
+  <g transform="translate(440 140)">
+    <rect width="320" height="120" rx="16" fill="#5b2c6f"/>
+    <g transform="translate(105 14)">
+      <rect width="110" height="26" rx="13" fill="#ffffff" stroke="#5b2c6f" stroke-width="2"/>
+      <use href="#eq-persona" x="10" y="5" width="16" height="16" color="#5b2c6f"/>
+      <text x="32" y="18" font-size="13" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-equipo-etiqueta-persona"><tspan x="32">Persona</tspan></text>
+    </g>
+    <text x="160" y="70" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle" data-i18n="project.mibus.diagram-equipo-po"><tspan x="160">Product Owner</tspan></text>
+    <text x="160" y="98" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" data-i18n="project.mibus.diagram-equipo-po-desc"><tspan x="160">Visión · prioridades · aprobación</tspan></text>
+  </g>
+  <g transform="translate(90 330)">
+    <rect width="320" height="126" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <g transform="translate(20 14)">
+      <rect width="64" height="26" rx="13" fill="#0f766e"/>
+      <use href="#eq-ia" x="9" y="5" width="16" height="16" color="#ffffff"/>
+      <text x="30" y="18" font-size="13" font-weight="600" fill="#ffffff" data-i18n="project.mibus.diagram-equipo-etiqueta-ia"><tspan x="30">IA</tspan></text>
+    </g>
+    <text x="20" y="66" font-size="20" font-weight="800" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-agente-dani"><tspan x="20">Dani</tspan></text>
+    <text x="20" y="90" font-size="15" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-equipo-agente-dani-perfil"><tspan x="20">UX/UI</tspan></text>
+    <text x="20" y="112" font-size="14" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-agente-dani-desc"><tspan x="20">Del diseño base al UI kit</tspan></text>
+  </g>
+  <g transform="translate(440 330)">
+    <rect width="320" height="126" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <g transform="translate(20 14)">
+      <rect width="64" height="26" rx="13" fill="#0f766e"/>
+      <use href="#eq-ia" x="9" y="5" width="16" height="16" color="#ffffff"/>
+      <text x="30" y="18" font-size="13" font-weight="600" fill="#ffffff" data-i18n="project.mibus.diagram-equipo-etiqueta-ia"><tspan x="30">IA</tspan></text>
+    </g>
+    <text x="20" y="66" font-size="20" font-weight="800" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-agente-cris"><tspan x="20">Cris</tspan></text>
+    <text x="20" y="90" font-size="15" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-equipo-agente-cris-perfil"><tspan x="20">Guía turístico</tspan></text>
+    <text x="20" y="112" font-size="14" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-agente-cris-desc"><tspan x="20">Lugares y guiones verificados</tspan></text>
+  </g>
+  <g transform="translate(790 330)">
+    <rect width="320" height="126" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <g transform="translate(20 14)">
+      <rect width="64" height="26" rx="13" fill="#0f766e"/>
+      <use href="#eq-ia" x="9" y="5" width="16" height="16" color="#ffffff"/>
+      <text x="30" y="18" font-size="13" font-weight="600" fill="#ffffff" data-i18n="project.mibus.diagram-equipo-etiqueta-ia"><tspan x="30">IA</tspan></text>
+    </g>
+    <text x="20" y="66" font-size="20" font-weight="800" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-agente-revi"><tspan x="20">Revi</tspan></text>
+    <text x="20" y="90" font-size="15" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-equipo-agente-revi-perfil"><tspan x="20">Programador</tspan></text>
+    <text x="20" y="112" font-size="14" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-agente-revi-desc"><tspan x="20">Código, pruebas y seguridad</tspan></text>
+  </g>
+  <text x="60" y="520" font-size="22" font-weight="800" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-titulo"><tspan x="60">Ciclo de cada versión</tspan></text>
+  <g transform="translate(40 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-reglas"><tspan x="16">Reglas</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-reglas-desc"><tspan x="16">Se revisan</tspan><tspan x="16" dy="1.2em">antes de nada</tspan></text>
+  </g>
+  <g transform="translate(230 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-auditoria"><tspan x="16">Auditoría</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-auditoria-desc"><tspan x="16">Seguridad,</tspan><tspan x="16" dy="1.2em">datos y código</tspan></text>
+  </g>
+  <g transform="translate(420 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-migracion"><tspan x="16">Prueba de</tspan><tspan x="16" dy="1.2em">migración</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-migracion-desc"><tspan x="16">Con datos de la</tspan><tspan x="16" dy="1.2em">versión anterior</tspan></text>
+  </g>
+  <g transform="translate(610 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-turno-real"><tspan x="16">Prueba en</tspan><tspan x="16" dy="1.2em">turno real</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-turno-real-desc"><tspan x="16">En el móvil,</tspan><tspan x="16" dy="1.2em">en la calle</tspan></text>
+  </g>
+  <g transform="translate(800 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-publicacion"><tspan x="16">Publicación</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-publicacion-desc"><tspan x="16">Primero Android,</tspan><tspan x="16" dy="1.2em">luego la web</tspan></text>
+  </g>
+  <g transform="translate(990 546)">
+    <rect width="170" height="166" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="30" cy="32" r="16" fill="#5b2c6f"/>
+    <text x="30" y="37" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+    <text x="16" y="78" font-size="17" font-weight="700" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-ciclo-novedades"><tspan x="16">Novedades</tspan><tspan x="16" dy="1.2em">y manual</tspan></text>
+    <text x="16" y="128" font-size="13.5" fill="#5c6a7d" data-i18n="project.mibus.diagram-equipo-ciclo-novedades-desc"><tspan x="16">Al día para</tspan><tspan x="16" dy="1.2em">todo el equipo</tspan></text>
+  </g>
+  <g stroke="#5c6a7d" stroke-width="2" fill="none" marker-end="url(#eq-flecha)">
+    <path d="M211 629 H228"/><path d="M401 629 H418"/><path d="M591 629 H608"/><path d="M781 629 H798"/><path d="M971 629 H988"/>
+    <path d="M1075 714 V756 a12 12 0 0 1 -12 12 H137 a12 12 0 0 1 -12 -12 V716"/>
+  </g>
+  <rect x="450" y="755" width="300" height="26" rx="13" fill="#f8fafc"/>
+  <text x="600" y="773" font-size="14" font-weight="600" fill="#5c6a7d" text-anchor="middle" data-i18n="project.mibus.diagram-equipo-ciclo-repite"><tspan x="600">Se repite en cada versión</tspan></text>
+  <g transform="translate(60 812)">
+    <g transform="translate(0 0)">
+      <rect width="110" height="26" rx="13" fill="#ffffff" stroke="#5b2c6f" stroke-width="2"/>
+      <use href="#eq-persona" x="10" y="5" width="16" height="16" color="#5b2c6f"/>
+      <text x="32" y="18" font-size="13" font-weight="600" fill="#5b2c6f" data-i18n="project.mibus.diagram-equipo-etiqueta-persona"><tspan x="32">Persona</tspan></text>
+    </g>
+    <text x="122" y="18" font-size="15" font-weight="500" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-leyenda-persona"><tspan x="122">Product Owner</tspan></text>
+    <g transform="translate(330 0)">
+      <rect width="64" height="26" rx="13" fill="#0f766e"/>
+      <use href="#eq-ia" x="9" y="5" width="16" height="16" color="#ffffff"/>
+      <text x="30" y="18" font-size="13" font-weight="600" fill="#ffffff" data-i18n="project.mibus.diagram-equipo-etiqueta-ia"><tspan x="30">IA</tspan></text>
+    </g>
+    <text x="406" y="18" font-size="15" font-weight="500" fill="#0f172a" data-i18n="project.mibus.diagram-equipo-leyenda-ia"><tspan x="406">Agente de IA, entrenado y delimitado por la Product Owner</tspan></text>
+  </g>
+</svg>

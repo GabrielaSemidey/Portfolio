@@ -140,9 +140,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 // ================================
-// MOBILE MENU
-// ================================
-// ================================
 // ICONOS
 // ================================
 // Los iconos son <svg><use href="#ic-nombre"> dentro de un <i class="fas fa-x">.
@@ -162,6 +159,9 @@ function marcaDeIcono(nombre) {
   );
 }
 
+// ================================
+// MOBILE MENU
+// ================================
 const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
 const navLinksContainer = document.querySelector(".nav-links");
 
@@ -196,33 +196,6 @@ document.querySelectorAll('a[href^="http"]').forEach((link) => {
 });
 
 // ================================
-// FORM VALIDATION
-// ================================
-const forms = document.querySelectorAll("form");
-
-forms.forEach((form) => {
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    const inputs = form.querySelectorAll("input[required], textarea[required]");
-    let isValid = true;
-
-    inputs.forEach((input) => {
-      if (!input.value.trim()) {
-        isValid = false;
-        input.classList.add("error");
-      } else {
-        input.classList.remove("error");
-      }
-    });
-
-    if (isValid) {
-      console.log("Form is valid");
-    }
-  });
-});
-
-// ================================
 // DEBOUNCE HELPER
 // ================================
 function debounce(func, wait) {
@@ -252,13 +225,6 @@ console.log(
   "%cEste portfolio está hecho con HTML, CSS y JavaScript vanilla. Sin frameworks, solo código limpio. 💜",
   "font-size: 12px; color: #64748b;"
 );
-
-// ================================
-// ERROR HANDLING
-// ================================
-window.addEventListener("error", (e) => {
-  console.error("Error detectado:", e.message);
-});
 
 // ================================
 // LIGHTBOX PARA IMÁGENES
@@ -488,6 +454,18 @@ window.addEventListener("error", (e) => {
       translateElement(element, key);
     });
 
+    // El texto alternativo de las imagenes tambien cambia de idioma. Va en su
+    // propia clave (data-i18n-alt) y se asigna como atributo, nunca como HTML.
+    document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+      const key = element.getAttribute("data-i18n-alt");
+      const valor = translations[currentLang] && translations[currentLang][key];
+      if (valor) {
+        element.setAttribute("alt", valor);
+      } else {
+        console.warn(`Translation missing for key: ${key}`);
+      }
+    });
+
     if (currentLang === "en") {
       langFlag.textContent = "🇬🇧";
       langText.textContent = "EN";
@@ -514,21 +492,11 @@ window.addEventListener("error", (e) => {
     localStorage.setItem("preferred-language", currentLang);
 
     applyTranslations();
-
-    console.log(
-      `%c🌐 Idioma cambiado a: ${currentLang.toUpperCase()}`,
-      "color: #14B8A6; font-weight: bold;"
-    );
   }
 
   langBtn.addEventListener("click", switchLanguage);
 
   applyTranslations();
-
-  console.log(
-    `%c🌐 Idioma inicial: ${currentLang.toUpperCase()}`,
-    "color: #5B2C6F; font-weight: bold;"
-  );
 })();
 
 // ================================
@@ -614,18 +582,12 @@ window.addEventListener("error", (e) => {
 
   updateTooltips();
 
-
   const langBtn = document.querySelector(".language-toggle__btn");
   if (langBtn) {
     langBtn.addEventListener("click", function() {
       setTimeout(updateTooltips, 50);
     });
   }
-
-  console.log(
-    "%c✨ Skill Pills tooltips inicializados con soporte multiidioma",
-    "color: #14B8A6; font-weight: bold;"
-  );
 })();
 
 // ================================
@@ -716,63 +678,11 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
-/* ==========================================
-   Funcionalidad del acordeón de LumiCoins
-   ========================================== */
-
-// Función para toggle del acordeón de recompensas
-function toggleRewards() {
-  const accordion = document.getElementById("rewardsAccordion");
-
-  if (accordion) {
-    accordion.classList.toggle("active");
-
-    const content = accordion.querySelector(".rewards-accordion__content");
-
-    if (accordion.classList.contains("active")) {
-      content.style.maxHeight = content.scrollHeight + "px";
-
-      setTimeout(() => {
-        content.scrollIntoView({
-          behavior: "smooth",
-          block: "nearest",
-        });
-      }, 300);
-    } else {
-      content.style.maxHeight = "0";
-    }
-  }
-}
-
+// ================================
+// ANIMACIÓN DE TARJETAS AL APARECER
+// ================================
 document.addEventListener("DOMContentLoaded", function () {
-  const accordionHeader = document.querySelector(".rewards-accordion__header");
-
-  if (accordionHeader && !accordionHeader.hasAttribute("onclick")) {
-    accordionHeader.addEventListener("click", toggleRewards);
-  }
-
-  // Añadir accesibilidad con teclado
-  if (accordionHeader) {
-    accordionHeader.setAttribute("tabindex", "0");
-    accordionHeader.setAttribute("role", "button");
-    accordionHeader.setAttribute("aria-expanded", "false");
-
-    accordionHeader.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        toggleRewards();
-
-        // Actualizar aria-expanded
-        const isExpanded = document
-          .getElementById("rewardsAccordion")
-          .classList.contains("active");
-        accordionHeader.setAttribute("aria-expanded", isExpanded);
-      }
-    });
-  }
-
   observeElements(".learning-card", "animate-fadeIn");
-  observeElements(".value-card", "animate-fadeIn");
   observeElements(".timeline-step", "animate-fadeIn");
   observeElements(".ai-tool-card", "animate-fadeIn");
 });
@@ -814,8 +724,6 @@ function observeElements(selector, animationClass) {
   });
 }
 
-// La animacion fadeInUp vive ahora en styles/base.css
-
 // ================================
 // AÑO DEL COPYRIGHT (siempre actualizado)
 // ================================
@@ -835,5 +743,22 @@ function observeElements(selector, animationClass) {
         break;
       }
     }
+  });
+})();
+
+// ================================
+// VIDEOS EN BUCLE (video[data-loop])
+// ================================
+// Si la persona pide reducir el movimiento, los videos no arrancan solos:
+// se quedan en su poster y muestran los controles para reproducirlos a mano.
+(function () {
+  "use strict";
+
+  if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  document.querySelectorAll("video[data-loop]").forEach((video) => {
+    video.removeAttribute("autoplay");
+    video.pause();
+    video.controls = true;
   });
 })();
